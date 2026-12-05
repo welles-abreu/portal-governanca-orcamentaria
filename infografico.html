@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infográfico — Arquitetura Agêntica, Motivação e Conteúdo | Portal de Governança Orçamentária</title>
+  <meta name="description" content="Infográfico demonstrando todas as etapas de elaboração do Portal de Governança Orçamentária sob perspectiva agêntica, sua motivação, conteúdo e supervisão do autor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #09192e;
+      --navy-900: #0f294a;
+      --navy-800: #163b66;
+      --teal-700: #0f766e;
+      --teal-500: #10b981;
+      --teal-soft: #e6f7f4;
+      --blue-700: #1d4ed8;
+      --blue-soft: #e6f0fa;
+      --amber-700: #b45309;
+      --amber-soft: #fef3c7;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --border: #dce4ef;
+      --text: #0f172a;
+      --muted: #475569;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: "Source Serif 4", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1160px, 92vw); margin: 0 auto; }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 58%, #123c54 100%);
+      color: #fff;
+      padding: 34px 0 38px;
+      border-bottom: 4px solid var(--teal-500);
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .nav-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      transition: all 0.16s ease;
+    }
+    .btn-accent { background: var(--teal-500); color: var(--navy-950); }
+    .btn-accent:hover { background: #34d399; }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.18); }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #99f6e4;
+      background: rgba(15, 118, 110, 0.3);
+      border: 1px solid rgba(153, 246, 228, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      margin: 0 0 10px;
+      line-height: 1.2;
+    }
+    .hero-lead {
+      color: #dbe7f3;
+      max-width: 78ch;
+      margin: 0;
+      font-size: 0.98rem;
+    }
+
+    main { padding: 36px 0 56px; display: grid; gap: 30px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(15, 41, 74, 0.05);
+    }
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal-700);
+      margin-bottom: 4px;
+    }
+    h2 {
+      font-family: var(--font-serif);
+      color: var(--navy-900);
+      font-size: 1.45rem;
+      margin: 0 0 12px;
+    }
+
+    /* Motivation + Content grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .bullet-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .bullet-list strong { color: var(--navy-900); }
+
+    .content-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .mini-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-900);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .mini-box strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--navy-900);
+      margin-bottom: 3px;
+    }
+    .mini-box span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Agentic Flow SVG */
+    .svg-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      overflow-x: auto;
+      margin-bottom: 22px;
+    }
+    .svg-box svg {
+      width: 100%;
+      min-width: 760px;
+      height: auto;
+      display: block;
+    }
+
+    /* 6 Stages Grid */
+    .stages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .stage-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--stage-color, var(--navy-900));
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .stage-num {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--stage-color, var(--navy-900));
+    }
+    .stage-card h3 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--navy-900);
+    }
+    .stage-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Parallel Subagents strip */
+    .agents-strip {
+      margin-top: 18px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .agents-strip h3 {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      color: var(--teal-700);
+    }
+    .agents-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .agent-chip {
+      background: #fff;
+      border: 1px solid #cceee7;
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 0.8rem;
+    }
+    .agent-chip strong {
+      display: block;
+      color: var(--navy-900);
+      margin-bottom: 2px;
+    }
+    .agent-chip span { color: var(--muted); }
+
+    /* AI Disclosure & LinkedIn Contact */
+    .disclosure-banner {
+      background: linear-gradient(135deg, #0f294a 0%, #15395b 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-left: 6px solid var(--teal-500);
+    }
+    .disclosure-text { max-width: 720px; }
+    .disclosure-text .eyebrow { margin-bottom: 10px; }
+    .disclosure-text h2 { color: #fff; margin-bottom: 8px; }
+    .disclosure-text p { margin: 0; color: #e2e8f0; font-size: 0.94rem; }
+    .disclosure-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    @media (max-width: 920px) {
+      .two-col, .stages-grid, .agents-row, .content-pills {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="eyebrow">Infográfico de Arquitetura &amp; Transparência</span>
+        <div class="nav-actions">
+          <a class="btn btn-accent" href="index.html">← Voltar ao Portal</a>
+          <a class="btn btn-ghost" href="video_tutorial.html">▶ Assistir Vídeo Tutorial</a>
+        </div>
+      </div>
+      <h1>Como Este Portal Foi Construído: Arquitetura Agêntica, Motivação e Conteúdo</h1>
+      <p class="hero-lead">
+        Demonstração transparente das 6 etapas de elaboração do <strong>Portal de Governança Orçamentária</strong> — da motivação estratégica de <strong>Welles Matias de Abreu</strong> à orquestração paralela de múltiplos agentes de IA para extrair dados, fundamentos teóricos e design de cada projeto.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Motivação + Conteúdo Presente -->
+    <section class="two-col">
+      <article class="card">
+        <span class="section-kicker">Por que este site existe?</span>
+        <h2>Motivação para Criar o Portal</h2>
+        <ul class="bullet-list">
+          <li><strong>Centralização em um Menu Único:</strong> reunir em um ponto de acesso direto iniciativas de orçamento público e dados abertos que antes estavam distribuídas em diferentes repositórios do GitHub.</li>
+          <li><strong>Ponte entre Pesquisa e Prática:</strong> conectar a produção científica de Welles Matias de Abreu (UnB, FGV, IPEA, RSP, RAP, PMR) a painéis reais de execução orçamentária e políticas públicas.</li>
+          <li><strong>Transparência Cidadã e Controle Social:</strong> traduzir indicadores técnicos do SIOP, Compras.gov.br, ANA e SISAGUA para linguagem clara, auditável e livre de dados pessoais (Zero PII / LGPD).</li>
+          <li><strong>Plataforma Viva e Extensível:</strong> manter uma arquitetura modular (<code>projects.js</code>) pronta para incorporar novos painéis e estudos sob demanda.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="section-kicker">O que você encontra aqui</span>
+        <h2>Conteúdo Presente no Portal</h2>
+        <div class="content-pills">
+          <div class="mini-box" style="border-left-color:#12283C;">
+            <strong>1. Página Profissional &amp; Acadêmica</strong>
+            <span>Trajetória de 28+ anos, catálogo pesquisável de publicações, CV Lattes, ORCID, Scholar e LinkedIn.</span>
+          </div>
+          <div class="mini-box" style="border-left-color:#0F766E;">
+            <strong>2. ECO-SOF (Prêmio SOF)</strong>
+            <span>Spending Review cruzando SIOP (Ação 2000) e Compras.gov.br com IA explicável e 0% de corte finalístico.</span>
+          </div>
+          <div class="mini-box" style="border-left-color:#0284C7;">
+            <strong>3. Operação Carro-Pipa</strong>
+            <span>Diagnóstico de 828 municípios (SIOP, ANA, SISAGUA, IBGE), índice P1–P4 e plano de transição hídrica.</span>
+          </div>
+          <div class="mini-box" style="border-left-color:#1D4ED8;">
+            <strong>4. Painel de Irrigação 2026</strong>
+            <span>Monitoramento diário do SIOP (Subfunção 607 / MIDR) com auditoria automática do Art. 42 do ADCT.</span>
+          </div>
+        </div>
+        <p style="margin:14px 0 0; font-size:0.86rem; color:var(--muted);">
+          Além dos 4 projetos, o portal traz a síntese dos <strong>4 Pilares de Governança Orçamentária</strong> fundamentados nas pesquisas do autor e acesso rápido às suas redes acadêmicas.
+        </p>
+      </article>
+    </section>
+
+    <!-- Fluxo Agêntico -->
+    <section class="card">
+      <span class="section-kicker">Perspectiva Multiagêntica</span>
+      <h2>Etapas de Elaboração do Portal com Agentes Especializados</h2>
+
+      <div class="svg-box">
+        <svg viewBox="0 0 980 230" role="img" aria-label="Fluxo agêntico em 6 etapas para construção do portal">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+            </marker>
+          </defs>
+
+          <!-- Etapa 1 -->
+          <rect x="10" y="55" width="142" height="115" rx="12" fill="#0f294a" />
+          <text x="81" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#99f6e4">ETAPA 1</text>
+          <text x="81" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Diretriz &amp;</text>
+          <text x="81" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Supervisão</text>
+          <text x="81" y="142" text-anchor="middle" font-size="10" fill="#cbd5e1">Autor define escopo</text>
+          <text x="81" y="156" text-anchor="middle" font-size="10" fill="#cbd5e1">e foco em pesquisa</text>
+          <line x1="152" y1="112" x2="176" y2="112" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)" />
+
+          <!-- Etapa 2 -->
+          <rect x="178" y="25" width="154" height="175" rx="12" fill="#e6f7f4" stroke="#0f766e" stroke-width="2" />
+          <text x="255" y="48" text-anchor="middle" font-size="11" font-weight="800" fill="#0f766e">ETAPA 2 (PARALELA)</text>
+          <text x="255" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f294a">4 Subagentes</text>
+          <rect x="190" y="76" width="130" height="24" rx="6" fill="#ffffff" stroke="#99f6e4" />
+          <text x="255" y="92" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Agente 1: Página Prof.</text>
+          <rect x="190" y="105" width="130" height="24" rx="6" fill="#ffffff" stroke="#99f6e4" />
+          <text x="255" y="121" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Agente 2: ECO-SOF</text>
+          <rect x="190" y="134" width="130" height="24" rx="6" fill="#ffffff" stroke="#99f6e4" />
+          <text x="255" y="150" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Agente 3: Carro-Pipa</text>
+          <rect x="190" y="163" width="130" height="24" rx="6" fill="#ffffff" stroke="#99f6e4" />
+          <text x="255" y="179" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Agente 4: Irrigação</text>
+          <line x1="332" y1="112" x2="356" y2="112" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)" />
+
+          <!-- Etapa 3 -->
+          <rect x="358" y="55" width="142" height="115" rx="12" fill="#e6f0fa" stroke="#1d4ed8" stroke-width="1.5" />
+          <text x="429" y="82" text-anchor="middle" font-size="11" font-weight="800" fill="#1d4ed8">ETAPA 3</text>
+          <text x="429" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#0f294a">Síntese Tripla</text>
+          <text x="429" y="124" text-anchor="middle" font-size="10" fill="#334155">• Dados &amp; KPIs</text>
+          <text x="429" y="139" text-anchor="middle" font-size="10" fill="#334155">• Governança</text>
+          <text x="429" y="154" text-anchor="middle" font-size="10" fill="#334155">• Design &amp; URLs</text>
+          <line x1="500" y1="112" x2="524" y2="112" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)" />
+
+          <!-- Etapa 4 -->
+          <rect x="526" y="55" width="142" height="115" rx="12" fill="#ffffff" stroke="#0f294a" stroke-width="1.5" />
+          <text x="597" y="82" text-anchor="middle" font-size="11" font-weight="800" fill="#0f294a">ETAPA 4</text>
+          <text x="597" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#0f294a">Construção</text>
+          <text x="597" y="124" text-anchor="middle" font-size="10" fill="#475569">index.html + CSS</text>
+          <text x="597" y="139" text-anchor="middle" font-size="10" fill="#475569">projects.js modular</text>
+          <text x="597" y="154" text-anchor="middle" font-size="10" fill="#475569">Foto &amp; Diagrama SVG</text>
+          <line x1="668" y1="112" x2="692" y2="112" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)" />
+
+          <!-- Etapa 5 -->
+          <rect x="694" y="55" width="132" height="115" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+          <text x="760" y="82" text-anchor="middle" font-size="11" font-weight="800" fill="#b45309">ETAPA 5</text>
+          <text x="760" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#0f294a">Validação &amp;</text>
+          <text x="760" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#0f294a">Deploy</text>
+          <text x="760" y="140" text-anchor="middle" font-size="10" fill="#475569">19 URLs checadas</text>
+          <text x="760" y="155" text-anchor="middle" font-size="10" fill="#475569">GitHub Pages HTTPS</text>
+          <line x1="826" y1="112" x2="848" y2="112" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)" />
+
+          <!-- Etapa 6 -->
+          <rect x="850" y="55" width="120" height="115" rx="12" fill="#0f766e" />
+          <text x="910" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#99f6e4">ETAPA 6</text>
+          <text x="910" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Portal Vivo</text>
+          <text x="910" y="124" text-anchor="middle" font-size="10" fill="#e6f7f4">Infográfico +</text>
+          <text x="910" y="139" text-anchor="middle" font-size="10" fill="#e6f7f4">Vídeo Tutorial +</text>
+          <text x="910" y="154" text-anchor="middle" font-size="10" fill="#e6f7f4">Novos links</text>
+        </svg>
+      </div>
+
+      <div class="stages-grid">
+        <div class="stage-card" style="--stage-color:#0f294a;">
+          <span class="stage-num">Etapa 1 • Diretriz Humana</span>
+          <h3>Escopo e Supervisão do Autor</h3>
+          <p>Welles Matias de Abreu definiu os 4 projetos prioritários, a centralidade das suas pesquisas em governança orçamentária e o formato de menu extensível.</p>
+        </div>
+        <div class="stage-card" style="--stage-color:#0f766e;">
+          <span class="stage-num">Etapa 2 • Execução Paralela</span>
+          <h3>4 Subagentes de Pesquisa</h3>
+          <p>Quatro agentes atuaram em paralelo lendo os repositórios locais para extrair URLs exatas, métricas, fundamentos legais e identidades visuais.</p>
+        </div>
+        <div class="stage-card" style="--stage-color:#1d4ed8;">
+          <span class="stage-num">Etapa 3 • Curadoria de Conteúdo</span>
+          <h3>Síntese Dados + Governança + Design</h3>
+          <p>Os achados foram consolidados em resumos estruturados por projeto e nos 4 pilares teóricos extraídos da tese e dos artigos do autor.</p>
+        </div>
+        <div class="stage-card" style="--stage-color:#0284c7;">
+          <span class="stage-num">Etapa 4 • Engenharia Front-end</span>
+          <h3>Menu Modular &amp; Identidade Visual</h3>
+          <p>Construção de <code>index.html</code>, <code>styles.css</code> e <code>projects.js</code> combinando sobriedade institucional, filtros dinâmicos, foto e destaque de autoria no topo.</p>
+        </div>
+        <div class="stage-card" style="--stage-color:#b45309;">
+          <span class="stage-num">Etapa 5 • Garantia de Qualidade</span>
+          <h3>Validação &amp; Publicação GitHub Pages</h3>
+          <p>Checagem de sintaxe JavaScript, auditoria das 19 URLs externas, criação do repositório público e ativação automática do GitHub Pages com HTTPS.</p>
+        </div>
+        <div class="stage-card" style="--stage-color:#059669;">
+          <span class="stage-num">Etapa 6 • Transparência &amp; Evolução</span>
+          <h3>Infográfico, Vídeo Tutorial e Atualizações</h3>
+          <p>Entrega de material explicativo (este infográfico e o vídeo tutorial narrado) e preparação do catálogo para receber novos projetos futuramente.</p>
+        </div>
+      </div>
+
+      <div class="agents-strip">
+        <h3>O que cada Subagente Especializado extraiu em paralelo:</h3>
+        <div class="agents-row">
+          <div class="agent-chip">
+            <strong>Subagente 1 • Página Profissional</strong>
+            <span>Links (LinkedIn, Lattes, ORCID, Scholar), foto e catálogo de artigos/livros sobre governança.</span>
+          </div>
+          <div class="agent-chip">
+            <strong>Subagente 2 • ECO-SOF</strong>
+            <span>Dados SIOP × Compras.gov.br, 6 agentes LGPD, Isolation Forest e paleta SOF.</span>
+          </div>
+          <div class="agent-chip">
+            <strong>Subagente 3 • Carro-Pipa</strong>
+            <span>828 municípios (ANA/SISAGUA/IBGE), R$ 5,97 bi SIOP, índice P1–P4 e payback de 5,33 anos.</span>
+          </div>
+          <div class="agent-chip">
+            <strong>Subagente 4 • Irrigação 2026</strong>
+            <span>SIOP SPARQL Subfunção 607 (MIDR), auditoria do Art. 42 do ADCT e design cidadão.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Declaração explícita de IA sob supervisão + Contato LinkedIn -->
+    <section class="disclosure-banner">
+      <div class="disclosure-text">
+        <span class="eyebrow">Transparência &amp; Supervisão Editorial</span>
+        <h2>Conteúdo Elaborado por IA sob Supervisão do Autor</h2>
+        <p>
+          Todo o conteúdo deste portal — textos, arquitetura agêntica, resumos dos projetos, infográfico e roteiro do vídeo tutorial — foi <strong>elaborado por Inteligência Artificial sob a supervisão e validação de Welles Matias de Abreu</strong>. Para eventuais dúvidas, sugestões, esclarecimentos ou verificação de conteúdo, entre em contato diretamente pelo LinkedIn do autor.
+        </p>
+      </div>
+      <div class="disclosure-actions">
+        <a class="btn btn-accent" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">
+          Contato via LinkedIn ↗
+        </a>
+        <a class="btn btn-ghost" href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer">
+          Página Profissional ↗
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
