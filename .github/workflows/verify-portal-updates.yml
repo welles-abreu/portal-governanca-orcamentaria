@@ -1,0 +1,45 @@
+name: Verificação Diária de Atualização do Portal
+
+on:
+  schedule:
+    # Executa todos os dias às 10:30 UTC (07:30 horário de Brasília), após os pipelines diários
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-portal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar requests
+        run: pip install requests
+
+      - name: Executar verificação de atualização dos projetos do portal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/verify_portal.py
+
+      - name: Publicar resumo no GitHub Actions
+        run: cat VERIFICATION_REPORT.md >> $GITHUB_STEP_SUMMARY
+
+      - name: Salvar histórico de status no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add portal_status.json VERIFICATION_REPORT.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: verificação diária do portal ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "Sem alterações no status do portal."
+          fi
