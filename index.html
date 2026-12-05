@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Governança Orçamentária — Welles Matias de Abreu</title>
+  <meta name="description" content="Portal centralizado de projetos, painéis de dados públicos, inovação e pesquisas em Governança Orçamentária de autoria de Welles Matias de Abreu." />
+  <meta name="author" content="Welles Matias de Abreu" />
+  <meta name="theme-color" content="#0F294A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#menu-projetos">Ir para o menu de projetos</a>
+
+  <!-- Barra de Navegação Superior -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Portal de Governança Orçamentária — Início">
+        <span class="brand-mark" aria-hidden="true">GO</span>
+        <span class="brand-text">
+          <strong>Governança Orçamentária</strong>
+          <small>Portal de Projetos &amp; Pesquisas • Welles Matias de Abreu</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#menu-projetos">Menu de Projetos</a>
+        <a href="#conceitos">Conceitos &amp; Pesquisa</a>
+        <a href="#autor">Autor &amp; Links</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-ghost" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-sm btn-primary" href="https://busca-cv-lattes.cnpq.br/curriculo/4517474555485897" target="_blank" rel="noopener noreferrer">CV Lattes</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#menu-projetos">Menu de Projetos</a>
+      <a href="#conceitos">Conceitos &amp; Pesquisa</a>
+      <a href="#autor">Autor &amp; Links</a>
+      <div class="mobile-drawer-links">
+        <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://busca-cv-lattes.cnpq.br/curriculo/4517474555485897" target="_blank" rel="noopener noreferrer">CV Lattes</a>
+        <a href="https://github.com/welles-abreu" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Institucional -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            Portal Centralizado • Dados Abertos &amp; Ciência do Orçamento
+          </div>
+          <h1>Governança Orçamentária na Prática e na Pesquisa</h1>
+          <p class="hero-lead">
+            Hub de acesso direto aos painéis interativos, soluções de inteligência orçamentária, diagnósticos de políticas públicas e produção acadêmica de <strong>Welles Matias de Abreu</strong> — unindo 28+ anos de atuação no orçamento federal à pesquisa científica em transparência fiscal, planejamento plurianual e governança pública humanizada.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#menu-projetos" class="btn btn-accent">Explorar Menu de Projetos ↓</a>
+            <a href="#conceitos" class="btn btn-outline-light">Fundamentos da Pesquisa</a>
+          </div>
+
+          <div class="quick-links-bar" aria-label="Perfis profissionais e acadêmicos">
+            <span class="quick-links-label">Perfis &amp; Produção:</span>
+            <div id="authorQuickLinks" class="quick-links-list"></div>
+          </div>
+        </div>
+
+        <aside class="hero-menu-card" aria-label="Acesso rápido aos projetos">
+          <div class="hero-menu-header">
+            <span class="badge-live">Menu Rápido</span>
+            <span id="projectCountBadge" class="count-pill">4 projetos ativos</span>
+          </div>
+          <ul id="quickMenuList" class="quick-menu-list"></ul>
+          <p class="hero-menu-note">
+            Portal em evolução contínua: novos painéis, estudos e ferramentas serão incorporados diretamente neste menu.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Faixa de Síntese de Dados do Ecossistema -->
+    <section class="metrics-strip" aria-label="Destaques do ecossistema de projetos">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <span class="metric-value">100%</span>
+          <span class="metric-label">Dados Públicos Abertos (SIOP, Compras.gov, ANA, IBGE, SISAGUA)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">4 Pilares</span>
+          <span class="metric-label">Orçamento Aberto, Transparência, PPA e Governança Humanizada</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">Zero PII</span>
+          <span class="metric-label">Conformidade estrita com LGPD, LAI e auditabilidade pública</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">Multi-Agente</span>
+          <span class="metric-label">Arquitetura analítica com validação e separação de papéis</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Central de Projetos -->
+    <section class="section" id="menu-projetos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Menu Centralizado no GitHub</span>
+            <h2>Projetos, Painéis e Soluções Disponíveis</h2>
+            <p class="section-desc">
+              Cada card sintetiza o objetivo, a base empírica de dados, os mecanismos de governança orçamentária aplicados e os destaques visuais de cada iniciativa.
+            </p>
+          </div>
+          <div class="controls-bar">
+            <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filtrar projetos por categoria"></div>
+            <label class="search-box">
+              <span class="sr-only">Buscar projeto</span>
+              <input type="search" id="projectSearch" placeholder="Filtrar por tema, dado ou tecnologia..." autocomplete="off" />
+            </label>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+
+        <!-- Card de Extensibilidade Futura -->
+        <div class="future-slot">
+          <div class="future-slot-icon" aria-hidden="true">+</div>
+          <div>
+            <h3>Espaço Reservado para Novas Incorporações</h3>
+            <p>
+              Este portal foi estruturado com catálogo modular em <code>projects.js</code> para receber novos painéis, notas técnicas, observatórios fiscais e projetos do GitHub sob demanda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conceitos de Governança Orçamentária -->
+    <section class="section section-alt" id="conceitos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Base Científica &amp; Conceitual</span>
+            <h2>Conceitos de Governança Orçamentária</h2>
+            <p class="section-desc">
+              Síntese teórica e aplicada fundamentada nas pesquisas de doutorado, pós-doutorado, artigos científicos, livros e estudos técnicos publicados por Welles Matias de Abreu.
+            </p>
+          </div>
+        </div>
+
+        <!-- Diagrama Conceitual SVG -->
+        <div class="framework-diagram-card">
+          <div class="framework-diagram-text">
+            <h3>Da Teoria à Decisão Pública: O Modelo Integrado</h3>
+            <p>
+              Na perspectiva desenvolvida pelo autor, a <strong>governança orçamentária</strong> supera a visão meramente contábil ou punitiva de controle. Ela articula <em>abertura institucional</em>, <em>transparência democrática</em>, <em>realismo no planejamento plurianual</em> e <em>qualidade do gasto</em> para converter recursos públicos em bem-estar social mensurável.
+            </p>
+            <ul class="framework-bullets">
+              <li><strong>Tríade da Integridade &amp; Controle Equilibrado:</strong> transparência fiscal potencializada por democracia e engajamento social (<em>Shackling the Leviathan</em>, PMR 2021).</li>
+              <li><strong>Planejamento e Orçamento Complementares:</strong> PPA e LOA integrados com foco em autonomia fiscal e redução de assimetrias federativas (IPEA, RSP/ENAP).</li>
+              <li><strong>Governança Pública Humanizada:</strong> liderança, estratégia e controle orientados a resultados para o cidadão, protegendo políticas finalísticas (ReGOV 2022).</li>
+            </ul>
+          </div>
+          <div class="framework-svg-wrap" aria-hidden="true">
+            <svg viewBox="0 0 420 280" class="framework-svg" role="img" aria-label="Diagrama dos 4 pilares da Governança Orçamentária">
+              <defs>
+                <linearGradient id="centerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0F294A" />
+                  <stop offset="100%" stop-color="#0F766E" />
+                </linearGradient>
+              </defs>
+              <line x1="210" y1="140" x2="95" y2="62" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" />
+              <line x1="210" y1="140" x2="325" y2="62" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" />
+              <line x1="210" y1="140" x2="95" y2="218" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" />
+              <line x1="210" y1="140" x2="325" y2="218" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" />
+
+              <rect x="16" y="24" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#2A608C" stroke-width="1.5" />
+              <text x="96" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Orçamento Aberto</text>
+              <text x="96" y="72" text-anchor="middle" font-size="10.5" fill="#475569">Participação &amp; Dados</text>
+
+              <rect x="244" y="24" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
+              <text x="324" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Transparência &amp; Integridade</text>
+              <text x="324" y="72" text-anchor="middle" font-size="10.5" fill="#475569">Democracia &amp; Accountability</text>
+
+              <rect x="16" y="184" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
+              <text x="96" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">PPA &amp; Autonomia Fiscal</text>
+              <text x="96" y="232" text-anchor="middle" font-size="10.5" fill="#475569">Realismo &amp; Federalismo</text>
+
+              <rect x="244" y="184" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
+              <text x="324" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Governança Humanizada</text>
+              <text x="324" y="232" text-anchor="middle" font-size="10.5" fill="#475569">Qualidade do Gasto Público</text>
+
+              <circle cx="210" cy="140" r="56" fill="url(#centerGrad)" />
+              <text x="210" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">Governança</text>
+              <text x="210" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#99F6E4">Orçamentária</text>
+            </svg>
+          </div>
+        </div>
+
+        <div id="conceptsGrid" class="concepts-grid"></div>
+      </div>
+    </section>
+
+    <!-- Autor e Rede Acadêmica/Profissional -->
+    <section class="section" id="autor">
+      <div class="container">
+        <div class="author-panel">
+          <div class="author-main">
+            <span class="section-kicker">Autoria &amp; Trajetória</span>
+            <h2>Welles Matias de Abreu</h2>
+            <p class="author-role">
+              Analista de Planejamento e Orçamento (SOF/MPO) • Assessor na DIORF/MIDR • Pós-Doutor em Administração Pública e Governo (FGV EAESP) • Doutor e Mestre em Administração (UnB) • Professor de Pós-Graduação (Grupo IBMEC)
+            </p>
+            <p class="author-bio">
+              Servidor público federal de carreira desde 1998, com atuação estratégica em mais de oito órgãos federais (SOF, MIDR, MMA, IBAMA, ANA, ANEEL, Trabalho e Previdência). Coordena voluntariamente o Comitê de Governança na Prática da Rede Governança Brasil (RGB) e colaborou como representante do Governo Brasileiro na iniciativa global GIFT (Global Initiative for Fiscal Transparency).
+            </p>
+            <div class="author-tags">
+              <span>Orçamento Público</span>
+              <span>Spending Review</span>
+              <span>Transparência Fiscal</span>
+              <span>Planejamento Plurianual</span>
+              <span>Federalismo Fiscal</span>
+              <span>Dados Abertos &amp; IA</span>
+            </div>
+          </div>
+
+          <div class="author-links-box">
+            <h3>Conecte-se e Acesse a Produção Completa</h3>
+            <div id="authorLinksGrid" class="author-links-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Portal de Governança Orçamentária</strong> — Autoria de Welles Matias de Abreu.
+        <span class="footer-sub">Consolidando transparência fiscal, ciência de dados e políticas públicas baseadas em evidências.</span>
+      </div>
+      <div class="footer-meta">
+        <span>Atualizável continuamente via <code>projects.js</code></span>
+        <a href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+</body>
+</html>
