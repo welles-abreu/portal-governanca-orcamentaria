@@ -225,13 +225,13 @@ const UI_I18N = {
 const AUTHOR_LINKS = [
   {
     label: "LinkedIn",
-    subtitle: { pt: "Perfil profissional", en: "Professional profile" },
+    subtitle: { pt: "Rede profissional", en: "Professional network" },
     url: "https://www.linkedin.com/in/welles-abreu"
   },
   {
-    label: "LinkedIn • Gov. Orçamentária",
+    label: "LinkedIn • Governança Orçamentária",
     subtitle: { pt: "Página sob gestão do autor", en: "Page managed by the author" },
-    url: "https://www.linkedin.com/company/79296615/"
+    url: "https://www.linkedin.com/company/governanca-orcamentaria/"
   },
   {
     label: "CV Lattes",
