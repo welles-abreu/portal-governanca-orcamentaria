@@ -1,0 +1,129 @@
+{
+  "verified_at": "2026-12-05T10:10:52-03:00",
+  "date": "2026-12-05",
+  "total_projects": 5,
+  "alerts_count": 0,
+  "alerts": [],
+  "projects": [
+    {
+      "id": "pagina-profissional",
+      "title": "Minha Página Profissional e Acadêmica",
+      "declared_status": "Ativo • Bilíngue (PT/EN)",
+      "primary_url": "https://welles-abreu.github.io/",
+      "github_repo": "welles-abreu/welles-abreu.github.io",
+      "daily_expected": false,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/welles-abreu.github.io",
+        "last_commit_at": "2026-12-05T12:45:22Z",
+        "hours_since_commit": 0.4,
+        "last_workflow": {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T12:50:49Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "eco-sof",
+      "title": "ECO-SOF — Radar Inteligente de Eficiência do Custeio",
+      "declared_status": "Prêmio SOF • Multi-Agente",
+      "primary_url": "https://welles-abreu.github.io/eco-sof-premio-sof/dashboard/index.html",
+      "github_repo": "welles-abreu/eco-sof-premio-sof",
+      "daily_expected": false,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/eco-sof-premio-sof",
+        "last_commit_at": "2026-12-01T16:36:33Z",
+        "hours_since_commit": 92.6,
+        "last_workflow": {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-01T16:37:25Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "operacao-carro-pipa",
+      "title": "Dados da Operação Carro-Pipa — Transição Hídrica",
+      "declared_status": "Ativo • 828 Municípios",
+      "primary_url": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
+      "github_repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
+      "daily_expected": false,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
+        "last_commit_at": "2026-12-01T11:30:22Z",
+        "hours_since_commit": 97.7,
+        "last_workflow": {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-01T11:31:07Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "painel-irrigacao",
+      "title": "Painel de Irrigação — LOA 2026 (MIDR / Subfunção 607)",
+      "declared_status": "Atualização Diária • SIOP",
+      "primary_url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+      "github_repo": "welles-abreu/painel-irrigacao-midr-2026",
+      "daily_expected": true,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/painel-irrigacao-midr-2026",
+        "last_commit_at": "2026-12-04T20:03:35Z",
+        "hours_since_commit": 17.1,
+        "last_workflow": {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-04T20:04:20Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "observatorio-orcamento-cidadao",
+      "title": "Observatório Orçamentário Cidadão — Transparência Multi-Esfera",
+      "declared_status": "Atualização Diária • Federal, Estadual & Municipal",
+      "primary_url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "github_repo": "welles-abreu/observatorio-orcamento-cidadao",
+      "daily_expected": true,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/observatorio-orcamento-cidadao",
+        "last_commit_at": "2026-12-05T13:09:36Z",
+        "hours_since_commit": 0.0,
+        "last_workflow": {
+          "name": "Atualização Diária de Transparência Orçamentária",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T13:09:47Z"
+        }
+      },
+      "fresh_ok": true
+    }
+  ]
+}
