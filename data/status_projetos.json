@@ -1,0 +1,33 @@
+{
+  "ultima_verificacao": "2026-12-05T11:21:00-03:00",
+  "projetos": [
+    {
+      "id": "pagina-profissional",
+      "repo": "welles-abreu/welles-abreu.github.io",
+      "url": "https://welles-abreu.github.io/",
+      "http_status": 200,
+      "ultimo_commit_github": null
+    },
+    {
+      "id": "eco-sof",
+      "repo": "welles-abreu/eco-sof-premio-sof",
+      "url": "https://welles-abreu.github.io/eco-sof-premio-sof/dashboard/index.html",
+      "http_status": 200,
+      "ultimo_commit_github": null
+    },
+    {
+      "id": "operacao-carro-pipa",
+      "repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
+      "url": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
+      "http_status": 200,
+      "ultimo_commit_github": null
+    },
+    {
+      "id": "painel-irrigacao",
+      "repo": "welles-abreu/painel-irrigacao-midr-2026",
+      "url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
+      "http_status": 200,
+      "ultimo_commit_github": null
+    }
+  ]
+}
