@@ -169,6 +169,18 @@ code {
   padding-left: 6px;
 }
 
+.btn-lang {
+  background: var(--blue-soft);
+  color: var(--navy-900);
+  border-color: var(--border-strong);
+  font-weight: 800;
+  min-width: 44px;
+}
+.btn-lang:hover {
+  background: var(--navy-900);
+  color: #fff;
+}
+
 .header-avatar {
   width: 24px;
   height: 24px;
