@@ -27,19 +27,20 @@
       </a>
 
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#menu-projetos">Menu de Projetos</a>
-        <a href="#conceitos">Conceitos &amp; Pesquisa</a>
-        <a href="#curadoria">Curadoria Científica</a>
-        <a href="#fontes">Dados &amp; Fontes</a>
-        <a href="infografico.html">Infográfico</a>
-        <a href="video_tutorial.html">Vídeo Tutorial</a>
-        <a href="#autor">Autor &amp; Links</a>
+        <a href="#menu-projetos" data-i18n="nav.projects">Menu de Projetos</a>
+        <a href="#conceitos" data-i18n="nav.concepts">Conceitos &amp; Pesquisa</a>
+        <a href="#curadoria" data-i18n="nav.curation">Curadoria Científica</a>
+        <a href="#fontes" data-i18n="nav.sources">Dados &amp; Fontes</a>
+        <a href="infografico.html" data-i18n="nav.infographic">Infográfico</a>
+        <a href="video_tutorial.html" data-i18n="nav.video">Vídeo Tutorial</a>
+        <a href="#autor" data-i18n="nav.author">Autor &amp; Links</a>
       </nav>
 
       <div class="header-actions">
+        <button type="button" id="langToggle" class="btn btn-sm btn-lang" aria-label="Switch language to English">EN</button>
         <a class="btn btn-sm btn-ghost btn-author-pill" href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer">
           <img src="assets/welles-portrait.jpg" alt="" class="header-avatar" />
-          <span>Página Profissional ↗</span>
+          <span data-i18n="header.profPage">Página Profissional ↗</span>
         </a>
         <a class="btn btn-sm btn-ghost" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn btn-sm btn-primary" href="https://busca-cv-lattes.cnpq.br/curriculo/4517474555485897" target="_blank" rel="noopener noreferrer">CV Lattes</a>
@@ -50,14 +51,16 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#menu-projetos">Menu de Projetos</a>
-      <a href="#conceitos">Conceitos &amp; Pesquisa</a>
-      <a href="#curadoria">Curadoria Científica</a>
-      <a href="infografico.html">Infográfico (Arquitetura Agêntica)</a>
-      <a href="video_tutorial.html">Vídeo Tutorial</a>
-      <a href="#autor">Autor &amp; Links</a>
+      <a href="#menu-projetos" data-i18n="nav.projects">Menu de Projetos</a>
+      <a href="#conceitos" data-i18n="nav.concepts">Conceitos &amp; Pesquisa</a>
+      <a href="#curadoria" data-i18n="nav.curation">Curadoria Científica</a>
+      <a href="#fontes" data-i18n="nav.sources">Dados &amp; Fontes</a>
+      <a href="infografico.html" data-i18n="nav.infographic">Infográfico</a>
+      <a href="video_tutorial.html" data-i18n="nav.video">Vídeo Tutorial</a>
+      <a href="#autor" data-i18n="nav.author">Autor &amp; Links</a>
       <div class="mobile-drawer-links">
-        <a href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer">Página Profissional</a>
+        <button type="button" id="langToggleMobile" class="btn btn-sm btn-lang">EN</button>
+        <a href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="header.profPage">Página Profissional</a>
         <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://busca-cv-lattes.cnpq.br/curriculo/4517474555485897" target="_blank" rel="noopener noreferrer">CV Lattes</a>
         <a href="https://github.com/welles-abreu" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -73,43 +76,43 @@
           <div class="author-hero-banner">
             <img src="assets/welles-portrait.jpg" alt="Foto de Welles Matias de Abreu" class="author-hero-avatar" />
             <div class="author-hero-info">
-              <span class="author-hero-kicker">Autoria do Portal</span>
+              <span class="author-hero-kicker" data-i18n="hero.authorship">Autoria do Portal</span>
               <strong class="author-hero-name">Welles Matias de Abreu</strong>
-              <span class="author-hero-role">APO (SOF/MPO) • Assessor DIORF/MIDR • Pós-Doutor (FGV) • Doutor (UnB)</span>
+              <span class="author-hero-role" data-i18n="hero.role">APO (SOF/MPO) • Assessor DIORF/MIDR • Pós-Doutor (FGV) • Doutor (UnB)</span>
             </div>
-            <a href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent author-hero-btn">
+            <a href="https://welles-abreu.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent author-hero-btn" data-i18n="header.profPage">
               Página Profissional ↗
             </a>
           </div>
 
           <div class="eyebrow">
             <span class="dot" aria-hidden="true"></span>
-            Portal Centralizado • Dados Abertos &amp; Ciência do Orçamento
+            <span data-i18n="hero.eyebrow">Portal Centralizado • Dados Abertos &amp; Ciência do Orçamento</span>
           </div>
-          <h1>Governança Orçamentária na Prática e na Pesquisa</h1>
-          <p class="hero-lead">
-            Hub de acesso direto aos painéis interativos, soluções de inteligência orçamentária, diagnósticos de políticas públicas e produção acadêmica de <strong>Welles Matias de Abreu</strong> — unindo 28+ anos de atuação no orçamento federal à pesquisa científica em transparência fiscal, planejamento plurianual e governança pública humanizada.
+          <h1 data-i18n="hero.title">Governança Orçamentária na Prática e na Pesquisa</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Hub de acesso direto aos painéis interativos, soluções de inteligência orçamentária, diagnósticos de políticas públicas e produção acadêmica de Welles Matias de Abreu — unindo 28+ anos de atuação no orçamento federal à pesquisa científica em transparência fiscal, planejamento plurianual e governança pública humanizada.
           </p>
 
           <div class="hero-cta">
-            <a href="#menu-projetos" class="btn btn-accent">Explorar Menu de Projetos ↓</a>
-            <a href="infografico.html" class="btn btn-outline-light">Infográfico Agêntico</a>
-            <a href="video_tutorial.html" class="btn btn-outline-light">▶ Vídeo Tutorial</a>
+            <a href="#menu-projetos" class="btn btn-accent" data-i18n="hero.ctaProjects">Explorar Menu de Projetos ↓</a>
+            <a href="infografico.html" class="btn btn-outline-light" data-i18n="hero.ctaInfographic">Infográfico Agêntico</a>
+            <a href="video_tutorial.html" class="btn btn-outline-light" data-i18n="hero.ctaVideo">▶ Vídeo Tutorial</a>
           </div>
 
           <div class="quick-links-bar" aria-label="Perfis profissionais e acadêmicos">
-            <span class="quick-links-label">Perfis &amp; Produção:</span>
+            <span class="quick-links-label" data-i18n="hero.profilesLabel">Perfis &amp; Produção:</span>
             <div id="authorQuickLinks" class="quick-links-list"></div>
           </div>
         </div>
 
         <aside class="hero-menu-card" aria-label="Acesso rápido aos projetos">
           <div class="hero-menu-header">
-            <span class="badge-live">Menu Rápido</span>
-            <span id="projectCountBadge" class="count-pill">4 projetos ativos</span>
+            <span class="badge-live" data-i18n="quickMenu.badge">Menu Rápido</span>
+            <span id="projectCountBadge" class="count-pill">3 projetos em destaque</span>
           </div>
           <ul id="quickMenuList" class="quick-menu-list"></ul>
-          <p class="hero-menu-note">
+          <p class="hero-menu-note" data-i18n="quickMenu.note">
             Portal em evolução contínua: novos painéis, estudos e ferramentas serão incorporados diretamente neste menu.
           </p>
         </aside>
@@ -121,19 +124,19 @@
       <div class="container metrics-grid">
         <div class="metric-item">
           <span class="metric-value">100%</span>
-          <span class="metric-label">Dados Públicos Abertos (SIOP, Compras.gov, ANA, IBGE, SISAGUA)</span>
+          <span class="metric-label" data-i18n="metrics.openData">Dados Públicos Abertos (SIOP, Compras.gov, ANA, IBGE, SISAGUA)</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">4 Pilares</span>
-          <span class="metric-label">Orçamento Aberto, Transparência, PPA e Governança Humanizada</span>
+          <span class="metric-value" data-i18n="metrics.pillarsTitle">4 Pilares</span>
+          <span class="metric-label" data-i18n="metrics.pillarsDesc">Orçamento Aberto, Transparência, Estratégia e Liderança visando melhorar a Governança Pública</span>
         </div>
         <div class="metric-item">
           <span class="metric-value">Zero PII</span>
-          <span class="metric-label">Conformidade estrita com LGPD, LAI e auditabilidade pública</span>
+          <span class="metric-label" data-i18n="metrics.lgpdDesc">Conformidade estrita com LGPD, LAI e auditabilidade pública</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">Multi-Agente</span>
-          <span class="metric-label">Arquitetura analítica com validação e separação de papéis</span>
+          <span class="metric-value" data-i18n="metrics.agentsTitle">Multi-Agente</span>
+          <span class="metric-label" data-i18n="metrics.agentsDesc">Arquitetura analítica com validação e separação de papéis</span>
         </div>
       </div>
     </section>
@@ -143,17 +146,17 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Menu Centralizado no GitHub</span>
-            <h2>Projetos, Painéis e Soluções Disponíveis</h2>
-            <p class="section-desc">
+            <span class="section-kicker" data-i18n="projects.kicker">Menu Centralizado no GitHub</span>
+            <h2 data-i18n="projects.title">Projetos, Painéis e Soluções Disponíveis</h2>
+            <p class="section-desc" data-i18n="projects.desc">
               Cada card sintetiza o objetivo, a base empírica de dados, os mecanismos de governança orçamentária aplicados e os destaques visuais de cada iniciativa.
             </p>
           </div>
           <div class="controls-bar">
             <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filtrar projetos por categoria"></div>
             <label class="search-box">
-              <span class="sr-only">Buscar projeto</span>
-              <input type="search" id="projectSearch" placeholder="Filtrar por tema, dado ou tecnologia..." autocomplete="off" />
+              <span class="sr-only" data-i18n="projects.searchLabel">Buscar projeto</span>
+              <input type="search" id="projectSearch" data-i18n-placeholder="projects.searchPlaceholder" placeholder="Filtrar por tema, dado ou tecnologia..." autocomplete="off" />
             </label>
           </div>
         </div>
@@ -164,8 +167,8 @@
         <div class="future-slot">
           <div class="future-slot-icon" aria-hidden="true">+</div>
           <div>
-            <h3>Espaço Reservado para Novas Incorporações</h3>
-            <p>
+            <h3 data-i18n="future.title">Espaço Reservado para Novas Incorporações</h3>
+            <p data-i18n="future.desc">
               Este portal foi estruturado com catálogo modular em <code>projects.js</code> para receber novos painéis, notas técnicas, observatórios fiscais e projetos do GitHub sob demanda.
             </p>
           </div>
@@ -178,9 +181,9 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Base Científica &amp; Conceitual</span>
-            <h2>Conceitos de Governança Orçamentária</h2>
-            <p class="section-desc">
+            <span class="section-kicker" data-i18n="concepts.kicker">Base Científica &amp; Conceitual</span>
+            <h2 data-i18n="concepts.title">Conceitos de Governança Orçamentária</h2>
+            <p class="section-desc" data-i18n="concepts.desc">
               Síntese teórica e aplicada fundamentada nas pesquisas de doutorado, pós-doutorado, artigos científicos, livros e estudos técnicos publicados por Welles Matias de Abreu.
             </p>
           </div>
@@ -189,14 +192,14 @@
         <!-- Diagrama Conceitual SVG -->
         <div class="framework-diagram-card">
           <div class="framework-diagram-text">
-            <h3>Da Teoria à Decisão Pública: O Modelo Integrado</h3>
-            <p>
-              Na perspectiva desenvolvida pelo autor, a <strong>governança orçamentária</strong> supera a visão meramente contábil ou punitiva de controle. Ela articula <em>abertura institucional</em>, <em>transparência democrática</em>, <em>realismo no planejamento plurianual</em> e <em>qualidade do gasto</em> para converter recursos públicos em bem-estar social mensurável.
+            <h3 data-i18n="framework.title">Da Teoria à Decisão Pública: O Modelo Integrado</h3>
+            <p data-i18n="framework.desc">
+              Na perspectiva desenvolvida pelo autor, a governança orçamentária supera a visão meramente contábil ou punitiva de controle. Ela articula abertura institucional, transparência democrática, realismo no planejamento plurianual e qualidade do gasto para converter recursos públicos em bem-estar social mensurável.
             </p>
             <ul class="framework-bullets">
-              <li><strong>Tríade da Integridade &amp; Controle Equilibrado:</strong> transparência fiscal potencializada por democracia e engajamento social (<em>Shackling the Leviathan</em>, PMR 2021).</li>
-              <li><strong>Planejamento e Orçamento Complementares:</strong> PPA e LOA integrados com foco em autonomia fiscal e redução de assimetrias federativas (IPEA, RSP/ENAP).</li>
-              <li><strong>Governança Pública Humanizada:</strong> liderança, estratégia e controle orientados a resultados para o cidadão, protegendo políticas finalísticas (ReGOV 2022).</li>
+              <li data-i18n="framework.b1">Tríade da Integridade &amp; Controle Equilibrado: transparência fiscal potencializada por democracia e engajamento social (Shackling the Leviathan, PMR 2021).</li>
+              <li data-i18n="framework.b2">Planejamento e Orçamento Complementares: PPA e LOA integrados com foco em autonomia fiscal e redução de assimetrias federativas (IPEA, RSP/ENAP).</li>
+              <li data-i18n="framework.b3">Governança Pública Humanizada: liderança, estratégia e controle orientados a resultados para o cidadão, protegendo políticas finalísticas (ReGOV 2022).</li>
             </ul>
           </div>
           <div class="framework-svg-wrap" aria-hidden="true">
@@ -213,24 +216,24 @@
               <line x1="210" y1="140" x2="325" y2="218" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" />
 
               <rect x="16" y="24" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#2A608C" stroke-width="1.5" />
-              <text x="96" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Orçamento Aberto</text>
-              <text x="96" y="72" text-anchor="middle" font-size="10.5" fill="#475569">Participação &amp; Dados</text>
+              <text x="96" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A" data-i18n="svg.p1Title">Orçamento Aberto</text>
+              <text x="96" y="72" text-anchor="middle" font-size="10.5" fill="#475569" data-i18n="svg.p1Sub">Participação &amp; Dados</text>
 
               <rect x="244" y="24" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
-              <text x="324" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Transparência &amp; Integridade</text>
-              <text x="324" y="72" text-anchor="middle" font-size="10.5" fill="#475569">Democracia &amp; Accountability</text>
+              <text x="324" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A" data-i18n="svg.p2Title">Transparência &amp; Integridade</text>
+              <text x="324" y="72" text-anchor="middle" font-size="10.5" fill="#475569" data-i18n="svg.p2Sub">Democracia &amp; Accountability</text>
 
               <rect x="16" y="184" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
-              <text x="96" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">PPA &amp; Autonomia Fiscal</text>
-              <text x="96" y="232" text-anchor="middle" font-size="10.5" fill="#475569">Realismo &amp; Federalismo</text>
+              <text x="96" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A" data-i18n="svg.p3Title">PPA &amp; Autonomia Fiscal</text>
+              <text x="96" y="232" text-anchor="middle" font-size="10.5" fill="#475569" data-i18n="svg.p3Sub">Realismo &amp; Federalismo</text>
 
               <rect x="244" y="184" width="160" height="72" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
-              <text x="324" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A">Governança Humanizada</text>
-              <text x="324" y="232" text-anchor="middle" font-size="10.5" fill="#475569">Qualidade do Gasto Público</text>
+              <text x="324" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0F294A" data-i18n="svg.p4Title">Estratégia &amp; Liderança</text>
+              <text x="324" y="232" text-anchor="middle" font-size="10.5" fill="#475569" data-i18n="svg.p4Sub">Governança Pública</text>
 
               <circle cx="210" cy="140" r="56" fill="url(#centerGrad)" />
-              <text x="210" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">Governança</text>
-              <text x="210" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#99F6E4">Orçamentária</text>
+              <text x="210" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF" data-i18n="svg.center1">Governança</text>
+              <text x="210" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#99F6E4" data-i18n="svg.center2">Orçamentária</text>
             </svg>
           </div>
         </div>
@@ -247,40 +250,40 @@
             <div class="author-profile-head">
               <img src="assets/welles-portrait.jpg" alt="Foto de Welles Matias de Abreu" class="author-panel-avatar" />
               <div>
-                <span class="section-kicker">Autoria &amp; Trajetória</span>
+                <span class="section-kicker" data-i18n="author.kicker">Autoria &amp; Trajetória</span>
                 <h2>Welles Matias de Abreu</h2>
-                <p class="author-role">
+                <p class="author-role" data-i18n="author.role">
                   Analista de Planejamento e Orçamento (SOF/MPO) • Assessor na DIORF/MIDR • Pós-Doutor em Administração Pública e Governo (FGV EAESP) • Doutor e Mestre em Administração (UnB) • Professor de Pós-Graduação (Grupo IBMEC)
                 </p>
               </div>
             </div>
-            <p class="author-bio">
+            <p class="author-bio" data-i18n="author.bio">
               Servidor público federal de carreira desde 1998, com atuação estratégica em mais de oito órgãos federais (SOF, MIDR, MMA, IBAMA, ANA, ANEEL, Trabalho e Previdência). Coordena voluntariamente o Comitê de Governança na Prática da Rede Governança Brasil (RGB) e colaborou como representante do Governo Brasileiro na iniciativa global GIFT (Global Initiative for Fiscal Transparency).
             </p>
             <div class="author-tags">
-              <span>Orçamento Público</span>
+              <span data-i18n="author.t1">Orçamento Público</span>
               <span>Spending Review</span>
-              <span>Transparência Fiscal</span>
-              <span>Planejamento Plurianual</span>
-              <span>Federalismo Fiscal</span>
-              <span>Dados Abertos &amp; IA</span>
+              <span data-i18n="author.t3">Transparência Fiscal</span>
+              <span data-i18n="author.t4">Planejamento Plurianual</span>
+              <span data-i18n="author.t5">Federalismo Fiscal</span>
+              <span data-i18n="author.t6">Dados Abertos &amp; IA</span>
             </div>
           </div>
 
           <div class="author-links-box">
-            <h3>Conecte-se e Acesse a Produção Completa</h3>
+            <h3 data-i18n="author.connectTitle">Conecte-se e Acesse a Produção Completa</h3>
             <div id="authorLinksGrid" class="author-links-grid"></div>
           </div>
         </div>
 
         <div class="ai-disclosure-box">
           <div>
-            <strong>Transparência sobre Inteligência Artificial &amp; Verificação de Conteúdo</strong>
-            <p>
-              Todo o conteúdo deste portal (textos, resumos dos projetos, infográfico e vídeo tutorial) foi <strong>elaborado por Inteligência Artificial sob a supervisão do autor, Welles Matias de Abreu</strong>. Para eventuais dúvidas, sugestões, esclarecimentos ou verificação de conteúdo, utilize o contato via LinkedIn do autor.
+            <strong data-i18n="ai.title">Transparência sobre Inteligência Artificial &amp; Verificação de Conteúdo</strong>
+            <p data-i18n="ai.desc">
+              Todo o conteúdo deste portal (textos, resumos dos projetos, infográfico e vídeo tutorial) foi elaborado por Inteligência Artificial sob a supervisão do autor, Welles Matias de Abreu. Para eventuais dúvidas, sugestões, esclarecimentos ou verificação de conteúdo, utilize o contato via LinkedIn do autor.
             </p>
           </div>
-          <a class="btn btn-primary btn-sm" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-primary btn-sm" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer" data-i18n="ai.cta">
             Contato no LinkedIn ↗
           </a>
         </div>
@@ -292,9 +295,9 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Curadoria Científica Diária • Anti-Alucinação (Crossref &amp; OpenAlex)</span>
-            <h2>Leitura Científica Recomendada sobre Governança Orçamentária</h2>
-            <p class="section-desc">
+            <span class="section-kicker" data-i18n="curadoria.kicker">Curadoria Científica Diária • Anti-Alucinação (Crossref &amp; OpenAlex)</span>
+            <h2 data-i18n="curadoria.title">Leitura Científica Recomendada sobre Governança Orçamentária</h2>
+            <p class="section-desc" data-i18n="curadoria.desc">
               Atualização diária automática com um artigo científico inédito e verificado diretamente nas bases Crossref/OpenAlex — sem repetições. As sugestões anteriores permanecem listadas abaixo para consulta contínua.
             </p>
           </div>
@@ -304,7 +307,7 @@
 
         <div class="curadoria-history-wrap">
           <div class="curadoria-history-header">
-            <h3>Arquivo de Leituras Anteriores</h3>
+            <h3 data-i18n="curadoria.archiveTitle">Arquivo de Leituras Anteriores</h3>
             <span id="curadoriaCount" class="count-pill">0 leituras anteriores</span>
           </div>
           <ul id="curadoriaHistorico" class="curadoria-history-list"></ul>
@@ -317,24 +320,28 @@
       <div class="container">
         <div class="lgpd-panel" style="margin-bottom:24px;" id="fontes">
           <div class="lgpd-header">
-            <span class="section-kicker">Transparência Máxima • Dados Abertos &amp; Código Fonte</span>
-            <h2>Consulta aos Dados e Fontes Oficiais (Auditabilidade Completa)</h2>
+            <span class="section-kicker" data-i18n="sources.kicker">Transparência Máxima • Dados Abertos &amp; Código Fonte</span>
+            <h2 data-i18n="sources.title">Consulta aos Dados e Fontes Oficiais (Auditabilidade Completa)</h2>
           </div>
           <div class="lgpd-grid">
             <div class="lgpd-item">
-              <strong>Dados &amp; Código deste Portal</strong>
+              <strong data-i18n="sources.portalTitle">Dados &amp; Código deste Portal</strong>
               <p>
-                Consulte diretamente o catálogo em <a href="projects.js" target="_blank" rel="noopener noreferrer">projects.js</a>, a curadoria verificada em <a href="data/curadoria.json" target="_blank" rel="noopener noreferrer">data/curadoria.json</a>, o script de atualização <a href="update_curadoria_diaria.ps1" target="_blank" rel="noopener noreferrer">update_curadoria_diaria.ps1</a> e o <a href="https://github.com/welles-abreu/portal-governanca-orcamentaria" target="_blank" rel="noopener noreferrer">repositório GitHub ↗</a>.
+                <a href="projects.js" target="_blank" rel="noopener noreferrer">projects.js</a> •
+                <a href="data/curadoria.json" target="_blank" rel="noopener noreferrer">data/curadoria.json</a> •
+                <a href="update_curadoria_diaria.ps1" target="_blank" rel="noopener noreferrer">update_curadoria_diaria.ps1</a> •
+                <a href="https://github.com/welles-abreu/portal-governanca-orcamentaria" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </p>
             </div>
             <div class="lgpd-item">
-              <strong>Fontes da Curadoria Científica</strong>
+              <strong data-i18n="sources.curationTitle">Fontes da Curadoria Científica</strong>
               <p>
-                Artigos verificados sem alucinações via <a href="https://api.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref REST API ↗</a> e <a href="https://api.openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex API ↗</a>.
+                <a href="https://api.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref REST API ↗</a> •
+                <a href="https://api.openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex API ↗</a>
               </p>
             </div>
             <div class="lgpd-item">
-              <strong>Fontes Oficiais dos Painéis (SIOP, Compras, ANA, IBGE)</strong>
+              <strong data-i18n="sources.govTitle">Fontes Oficiais dos Painéis (SIOP, Compras, ANA, IBGE)</strong>
               <p>
                 <a href="https://www1.siop.planejamento.gov.br/sparql/" target="_blank" rel="noopener noreferrer">SIOP SPARQL (MPO) ↗</a> •
                 <a href="https://dadosabertos.compras.gov.br/swagger-ui/index.html" target="_blank" rel="noopener noreferrer">Compras.gov.br (MGI) ↗</a> •
@@ -344,12 +351,12 @@
               </p>
             </div>
             <div class="lgpd-item">
-              <strong>Bases Tratadas dos Projetos Vinculados</strong>
+              <strong data-i18n="sources.reposTitle">Bases Tratadas dos Projetos Vinculados</strong>
               <p>
-                <a href="https://github.com/welles-abreu/eco-sof-premio-sof/tree/main/data/outputs" target="_blank" rel="noopener noreferrer">Dados ECO-SOF ↗</a> •
-                <a href="https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica/tree/main/dados" target="_blank" rel="noopener noreferrer">CSVs Carro-Pipa ↗</a> •
-                <a href="https://github.com/welles-abreu/painel-irrigacao-midr-2026/tree/main/data" target="_blank" rel="noopener noreferrer">JSON/CSV Irrigação ↗</a> •
-                <a href="https://github.com/welles-abreu/welles-abreu.github.io/blob/main/app.js" target="_blank" rel="noopener noreferrer">Catálogo Página Profissional ↗</a>
+                <a href="https://github.com/welles-abreu/eco-sof-premio-sof/tree/main/data/outputs" target="_blank" rel="noopener noreferrer">ECO-SOF ↗</a> •
+                <a href="https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica/tree/main/dados" target="_blank" rel="noopener noreferrer">Carro-Pipa ↗</a> •
+                <a href="https://github.com/welles-abreu/painel-irrigacao-midr-2026/tree/main/data" target="_blank" rel="noopener noreferrer">Irrigação ↗</a> •
+                <a href="https://github.com/welles-abreu/welles-abreu.github.io/blob/main/app.js" target="_blank" rel="noopener noreferrer">app.js ↗</a>
               </p>
             </div>
           </div>
@@ -357,25 +364,25 @@
 
         <div class="lgpd-panel">
           <div class="lgpd-header">
-            <span class="section-kicker">Lei nº 13.709/2018 • Privacy by Design</span>
-            <h2>Aviso de Privacidade e Conformidade com a LGPD</h2>
+            <span class="section-kicker" data-i18n="lgpd.kicker">Lei nº 13.709/2018 • Privacy by Design</span>
+            <h2 data-i18n="lgpd.title">Aviso de Privacidade e Conformidade com a LGPD</h2>
           </div>
           <div class="lgpd-grid">
             <div class="lgpd-item">
-              <strong>Controlador e Finalidade (Art. 9º, I–III)</strong>
-              <p>Este portal é mantido por <strong>Welles Matias de Abreu</strong> para divulgação científica, transparência fiscal e acesso a projetos em dados públicos abertos (Lei nº 12.527/2011 — LAI e Art. 7º, §§ 3º–4º da LGPD).</p>
+              <strong data-i18n="lgpd.c1Title">Controlador e Finalidade (Art. 9º, I–III)</strong>
+              <p data-i18n="lgpd.c1Desc">Este portal é mantido por Welles Matias de Abreu para divulgação científica, transparência fiscal e acesso a projetos em dados públicos abertos (Lei nº 12.527/2011 — LAI e Art. 7º, §§ 3º–4º da LGPD).</p>
             </div>
             <div class="lgpd-item">
-              <strong>Zero Cookies e Zero Rastreamento</strong>
-              <p>Não utilizamos cookies, Google Analytics, pixels de rastreamento, formulários de captura ou armazenamento local (<code>localStorage</code>/<code>sessionStorage</code>). Filtros e reprodução de áudio ocorrem exclusivamente no navegador.</p>
+              <strong data-i18n="lgpd.c2Title">Zero Cookies e Zero Rastreamento</strong>
+              <p data-i18n="lgpd.c2Desc">Não utilizamos cookies, Google Analytics, pixels de rastreamento, formulários de captura ou armazenamento local (localStorage/sessionStorage). Filtros e reprodução de áudio ocorrem exclusivamente no navegador.</p>
             </div>
             <div class="lgpd-item">
-              <strong>Infraestrutura e Links Externos (Art. 33)</strong>
-              <p>A hospedagem estática no GitHub Pages e o carregamento de tipografia (Google Fonts) podem registrar logs técnicos de IP pelos respectivos provedores. Todos os links externos utilizam proteção <code>rel="noopener noreferrer"</code>.</p>
+              <strong data-i18n="lgpd.c3Title">Infraestrutura e Links Externos (Art. 33)</strong>
+              <p data-i18n="lgpd.c3Desc">A hospedagem estática no GitHub Pages e o carregamento de tipografia (Google Fonts) podem registrar logs técnicos de IP pelos respectivos provedores. Todos os links externos utilizam proteção rel="noopener noreferrer".</p>
             </div>
             <div class="lgpd-item">
-              <strong>Direitos do Titular e Contato (Arts. 18 e 41)</strong>
-              <p>Para solicitação de confirmação, acesso, retificação, eliminação ou esclarecimentos sobre tratamento de dados, contate o responsável pelo <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> ou por <a href="mailto:wellesmatias@gmail.com">e-mail</a>.</p>
+              <strong data-i18n="lgpd.c4Title">Direitos do Titular e Contato (Arts. 18 e 41)</strong>
+              <p data-i18n="lgpd.c4Desc">Para solicitação de confirmação, acesso, retificação, eliminação ou esclarecimentos sobre tratamento de dados, contate o responsável pelo LinkedIn ou por e-mail (wellesmatias@gmail.com).</p>
             </div>
           </div>
         </div>
@@ -386,12 +393,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>Portal de Governança Orçamentária</strong> — Autoria de Welles Matias de Abreu.
-        <span class="footer-sub">Consolidando transparência fiscal, ciência de dados e políticas públicas baseadas em evidências.</span>
+        <strong data-i18n="footer.brand">Portal de Governança Orçamentária</strong> — <span data-i18n="footer.author">Autoria de Welles Matias de Abreu.</span>
+        <span class="footer-sub" data-i18n="footer.sub">Consolidando transparência fiscal, ciência de dados e políticas públicas baseadas em evidências.</span>
       </div>
       <div class="footer-meta">
-        <span>Atualizável continuamente via <code>projects.js</code></span>
-        <a href="#topo">Voltar ao topo ↑</a>
+        <span data-i18n="footer.updatable">Atualizável continuamente via projects.js</span>
+        <a href="#topo" data-i18n="footer.top">Voltar ao topo ↑</a>
       </div>
     </div>
   </footer>
