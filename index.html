@@ -29,6 +29,7 @@
       <nav class="main-nav" aria-label="Navegação principal">
         <a href="#menu-projetos">Menu de Projetos</a>
         <a href="#conceitos">Conceitos &amp; Pesquisa</a>
+        <a href="#curadoria">Curadoria Científica</a>
         <a href="infografico.html">Infográfico</a>
         <a href="video_tutorial.html">Vídeo Tutorial</a>
         <a href="#autor">Autor &amp; Links</a>
@@ -50,6 +51,7 @@
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <a href="#menu-projetos">Menu de Projetos</a>
       <a href="#conceitos">Conceitos &amp; Pesquisa</a>
+      <a href="#curadoria">Curadoria Científica</a>
       <a href="infografico.html">Infográfico (Arquitetura Agêntica)</a>
       <a href="video_tutorial.html">Vídeo Tutorial</a>
       <a href="#autor">Autor &amp; Links</a>
@@ -283,6 +285,31 @@
         </div>
       </div>
     </section>
+
+    <!-- Curadoria Científica Diária (na parte inferior do portal) -->
+    <section class="section section-alt" id="curadoria">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Curadoria Científica Diária • Anti-Alucinação (Crossref &amp; OpenAlex)</span>
+            <h2>Leitura Científica Recomendada sobre Governança Orçamentária</h2>
+            <p class="section-desc">
+              Atualização diária automática com um artigo científico inédito e verificado diretamente nas bases Crossref/OpenAlex — sem repetições. As sugestões anteriores permanecem listadas abaixo para consulta contínua.
+            </p>
+          </div>
+        </div>
+
+        <article id="curadoriaHoje" class="curadoria-today-card" aria-live="polite"></article>
+
+        <div class="curadoria-history-wrap">
+          <div class="curadoria-history-header">
+            <h3>Arquivo de Leituras Anteriores</h3>
+            <span id="curadoriaCount" class="count-pill">0 leituras anteriores</span>
+          </div>
+          <ul id="curadoriaHistorico" class="curadoria-history-list"></ul>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -299,5 +326,6 @@
   </footer>
 
   <script src="projects.js"></script>
+  <script src="curadoria.js"></script>
 </body>
 </html>
