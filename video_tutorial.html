@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vídeo Tutorial — Como Usar o Portal de Governança Orçamentária</title>
+  <meta name="description" content="Vídeo tutorial interativo e narrado em português explicando como usar o Portal de Governança Orçamentária e quais são os seus conteúdos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #081321;
+      --panel: #0f2137;
+      --panel-2: #152d49;
+      --border: #234366;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --teal: #10b981;
+      --teal-dark: #0f766e;
+      --blue: #38bdf8;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: "Source Serif 4", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1140px, 92vw); margin: 0 auto; }
+
+    .topbar {
+      background: #060f1a;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      background: var(--teal);
+      color: #04201a;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .brand-title h1 {
+      font-size: 1.05rem;
+      margin: 0;
+    }
+    .top-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.16s ease;
+    }
+    .btn-accent { background: var(--teal); color: #04201a; }
+    .btn-accent:hover { background: #34d399; }
+    .btn-ghost { background: var(--panel); color: var(--ink); border-color: var(--border); }
+    .btn-ghost:hover { background: var(--panel-2); }
+
+    main { padding: 26px 0 48px; display: grid; gap: 22px; }
+
+    .player-layout {
+      display: grid;
+      grid-template-columns: 1.45fr 0.75fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    /* Stage */
+    .stage-wrap {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .stage-screen {
+      background: linear-gradient(135deg, #0b1c33 0%, #102a49 58%, #0f3f4c 100%);
+      padding: 32px 30px 26px;
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .scene-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .scene-step {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.3);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .voice-status {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .scene-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+      margin: 0 0 10px;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .scene-subtitle {
+      font-size: 0.96rem;
+      color: #bae6fd;
+      margin: 0 0 18px;
+    }
+
+    .scene-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .scene-bullets li {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-left: 4px solid var(--teal);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+
+    .caption-box {
+      margin-top: 20px;
+      background: rgba(6, 15, 26, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      color: #f8fafc;
+    }
+    .caption-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #6ee7b7;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    /* Controls */
+    .controls {
+      padding: 16px 20px;
+      background: #0b1829;
+      display: grid;
+      gap: 12px;
+    }
+    .progress-bar {
+      width: 100%;
+      height: 7px;
+      background: #1e3552;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 16.6%;
+      background: linear-gradient(90deg, var(--teal), var(--blue));
+      transition: width 0.25s ease;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .speed-select {
+      background: var(--panel);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-family: inherit;
+      font-size: 0.82rem;
+    }
+
+    /* Chapters Sidebar */
+    .chapters-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .chapters-panel h2 {
+      font-size: 1rem;
+      margin: 0 0 12px;
+      color: #99f6e4;
+    }
+    .chapter-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+    }
+    .chapter-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 10px 12px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .chapter-btn:hover { border-color: var(--teal); }
+    .chapter-btn.active {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: var(--teal);
+    }
+    .chapter-btn strong {
+      display: block;
+      font-size: 0.86rem;
+    }
+    .chapter-btn span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Disclosure & Contact */
+    .info-banner {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--teal);
+      border-radius: 14px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .info-banner p {
+      margin: 0;
+      max-width: 740px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .info-banner strong { color: #fff; }
+
+    @media (max-width: 900px) {
+      .player-layout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-title">
+        <span class="badge">Vídeo Tutorial</span>
+        <h1>Como Usar o Portal de Governança Orçamentária</h1>
+      </div>
+      <div class="top-links">
+        <a class="btn btn-accent" href="index.html">← Voltar ao Portal</a>
+        <a class="btn btn-ghost" href="infografico.html">Ver Infográfico</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn do Autor ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="player-layout">
+      <section class="stage-wrap" aria-label="Player do vídeo tutorial">
+        <div class="stage-screen">
+          <div>
+            <div class="scene-meta">
+              <span class="scene-step" id="sceneStep">Cena 1 de 6</span>
+              <span class="voice-status" id="voiceStatus">Pronto para reproduzir (narração pt-BR + legendas)</span>
+            </div>
+            <h2 class="scene-title" id="sceneTitle"></h2>
+            <p class="scene-subtitle" id="sceneSubtitle"></p>
+            <ul class="scene-bullets" id="sceneBullets"></ul>
+          </div>
+
+          <div class="caption-box">
+            <span class="caption-label">Narração / Legenda Sincronizada</span>
+            <span id="sceneCaption"></span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="progress-bar" aria-hidden="true">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="controls-row">
+            <div class="btn-group">
+              <button type="button" class="btn btn-accent" id="btnPlayPause">▶ Reproduzir Tutorial</button>
+              <button type="button" class="btn btn-ghost" id="btnPrev">← Anterior</button>
+              <button type="button" class="btn btn-ghost" id="btnNext">Próxima →</button>
+              <button type="button" class="btn btn-ghost" id="btnStop">■ Parar</button>
+            </div>
+            <label style="font-size:0.82rem; color:var(--muted);">
+              Velocidade:
+              <select id="speedSelect" class="speed-select">
+                <option value="0.9">0.9x</option>
+                <option value="1" selected>1.0x (Normal)</option>
+                <option value="1.15">1.15x</option>
+                <option value="1.3">1.3x</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <aside class="chapters-panel">
+        <h2>Roteiro do Tutorial (6 Cenas)</h2>
+        <ul class="chapter-list" id="chapterList"></ul>
+      </aside>
+    </div>
+
+    <section class="info-banner">
+      <p>
+        <strong>Transparência sobre Inteligência Artificial:</strong> Este vídeo tutorial e todo o conteúdo do portal foram <strong>elaborados por IA sob a supervisão do autor, Welles Matias de Abreu</strong>. Para dúvidas, sugestões, esclarecimentos ou verificação de conteúdo, contate o autor pelo LinkedIn.
+      </p>
+      <a class="btn btn-accent" href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">
+        Falar no LinkedIn ↗
+      </a>
+    </section>
+  </main>
+
+  <script>
+    const SCENES = [
+      {
+        title: "1. Boas-vindas ao Portal de Governança Orçamentária",
+        subtitle: "Um menu centralizado que une prática no setor público federal e pesquisa científica",
+        bullets: [
+          "Autoria de Welles Matias de Abreu — APO (SOF/MPO), Assessor na DIORF/MIDR, Pós-Doutor (FGV) e Doutor (UnB).",
+          "Objetivo: centralizar em uma única página os links dos projetos no GitHub, seus resumos e fundamentos teóricos.",
+          "100% baseado em dados abertos oficiais e livre de dados pessoais (Zero PII / LGPD)."
+        ],
+        narration:
+          "Olá! Bem-vindo ao vídeo tutorial do Portal de Governança Orçamentária, de autoria de Welles Matias de Abreu. Este site foi criado para centralizar, em formato de menu, os principais painéis de dados públicos, soluções de inovação no gasto público e pesquisas acadêmicas do autor."
+      },
+      {
+        title: "2. Autoria no Topo e Links Acadêmicos",
+        subtitle: "Acesso imediato à Página Profissional, LinkedIn, CV Lattes, ORCID e Scholar",
+        bullets: [
+          "No topo da página e na barra superior, clique em 'Página Profissional' para abrir o portfólio completo.",
+          "Ao lado do resumo do autor, você encontra links diretos para LinkedIn, Currículo Lattes, ORCID, Google Scholar e GitHub.",
+          "Use o 'Menu Rápido' à direita no Hero para saltar diretamente para qualquer um dos 4 projetos ativos."
+        ],
+        narration:
+          "Logo no topo do portal, você visualiza a foto do autor e o botão direto para a Página Profissional. Na mesma área, estão disponíveis os acessos ao LinkedIn, Currículo Lattes, ORCID, Google Scholar e GitHub, além do Menu Rápido para abrir cada projeto em um clique."
+      },
+      {
+        title: "3. Como Usar o Menu Central de Projetos",
+        subtitle: "Filtros por categoria, busca instantânea e leitura estruturada em 3 pilares",
+        bullets: [
+          "Use os botões de filtro ('Todos', 'Inovação & Eficiência', 'Dados & Políticas Públicas', 'Perfil & Pesquisa').",
+          "Digite palavras-chave na caixa de busca (ex.: SIOP, LGPD, irrigação, carro-pipa) para filtrar na hora.",
+          "Cada card resume: Dados & Escala, Governança Orçamentária aplicada e destaques de Design."
+        ],
+        narration:
+          "Descendo para o Menu Central de Projetos, você pode filtrar por categoria ou digitar qualquer palavra-chave na busca para encontrar temas específicos. Cada cartão apresenta um resumo claro dividido em três eixos: dados e escala, governança orçamentária e arquitetura visual."
+      },
+      {
+        title: "4. Os 4 Projetos Integrados no Portal",
+        subtitle: "Portfólio, Spending Review (ECO-SOF), Transição Hídrica e Irrigação 2026",
+        bullets: [
+          "Página Profissional: trajetória de 28+ anos e catálogo pesquisável de artigos, livros e colunas.",
+          "ECO-SOF (Prêmio SOF): cruza SIOP (Ação 2000) e Compras.gov.br com IA explicável e 0% de corte finalístico.",
+          "Operação Carro-Pipa e Painel de Irrigação 2026: monitoramento de 828 municípios e auditoria do Art. 42 do ADCT."
+        ],
+        narration:
+          "Os quatro projetos reunidos aqui cobrem o ciclo completo da governança pública: a Página Profissional reúne a produção acadêmica; o ECO-SOF identifica economia administrativa sem cortar políticas finalísticas; o painel da Operação Carro-Pipa propõe transição hídrica para 828 municípios; e o Painel de Irrigação audita diariamente o orçamento de 2026."
+      },
+      {
+        title: "5. Conceitos de Governança Orçamentária",
+        subtitle: "Os 4 pilares científicos extraídos das pesquisas do autor",
+        bullets: [
+          "Pilar 1: Orçamento Aberto e Desenvolvimento Social (Tese UnB, Emerald, RAP/FGV).",
+          "Pilar 2: Transparência Fiscal, Democracia e Integridade (PMR, RCO/USP).",
+          "Pilar 3 e 4: Planejamento Plurianual (PPA), Autonomia Fiscal e Governança Humanizada (IPEA, RSP, ReGOV)."
+        ],
+        narration:
+          "Na seção Conceitos de Governança Orçamentária, um diagrama interativo e quatro cartões sintetizam as pesquisas do autor: orçamento aberto para o desenvolvimento social, transparência combinada com democracia, planejamento plurianual com autonomia fiscal e governança pública humanizada."
+      },
+      {
+        title: "6. IA sob Supervisão, Atualizações e Contato",
+        subtitle: "Transparência editorial e canal direto no LinkedIn",
+        bullets: [
+          "Todo o conteúdo deste portal foi elaborado por Inteligência Artificial sob a supervisão do autor.",
+          "O catálogo em projects.js permite incorporar novos projetos e links continuamente sob demanda.",
+          "Dúvidas, sugestões, esclarecimentos ou verificação de conteúdo? Fale pelo LinkedIn: linkedin.com/in/welles-abreu."
+        ],
+        narration:
+          "Por fim, reforçamos nossa transparência: todo o conteúdo deste portal, do infográfico e deste tutorial foi elaborado por Inteligência Artificial sob a supervisão do autor, Welles Matias de Abreu. Para dúvidas, sugestões, esclarecimentos ou verificação de conteúdo, acesse o LinkedIn do autor. Obrigado por assistir!"
+      }
+    ];
+
+    let currentIndex = 0;
+    let isPlaying = false;
+    let fallbackTimer = null;
+
+    const sceneStep = document.getElementById("sceneStep");
+    const sceneTitle = document.getElementById("sceneTitle");
+    const sceneSubtitle = document.getElementById("sceneSubtitle");
+    const sceneBullets = document.getElementById("sceneBullets");
+    const sceneCaption = document.getElementById("sceneCaption");
+    const progressFill = document.getElementById("progressFill");
+    const voiceStatus = document.getElementById("voiceStatus");
+    const btnPlayPause = document.getElementById("btnPlayPause");
+    const chapterList = document.getElementById("chapterList");
+    const speedSelect = document.getElementById("speedSelect");
+
+    function renderChapters() {
+      chapterList.innerHTML = SCENES.map(
+        (s, i) => `
+          <li>
+            <button type="button" class="chapter-btn ${i === currentIndex ? "active" : ""}" data-idx="${i}">
+              <strong>${s.title}</strong>
+              <span>${s.subtitle}</span>
+            </button>
+          </li>
+        `
+      ).join("");
+
+      chapterList.querySelectorAll(".chapter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.idx);
+          goToScene(idx, isPlaying);
+        });
+      });
+    }
+
+    function renderScene() {
+      const s = SCENES[currentIndex];
+      sceneStep.textContent = `Cena ${currentIndex + 1} de ${SCENES.length}`;
+      sceneTitle.textContent = s.title;
+      sceneSubtitle.textContent = s.subtitle;
+      sceneBullets.innerHTML = s.bullets.map((b) => `<li>${b}</li>`).join("");
+      sceneCaption.textContent = s.narration;
+      progressFill.style.width = `${((currentIndex + 1) / SCENES.length) * 100}%`;
+      renderChapters();
+    }
+
+    function stopSpeech() {
+      clearTimeout(fallbackTimer);
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    }
+
+    function speakCurrentScene() {
+      stopSpeech();
+      if (!isPlaying) return;
+
+      const text = SCENES[currentIndex].narration;
+      if ("speechSynthesis" in window) {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "pt-BR";
+        utter.rate = Number(speedSelect.value) || 1;
+        const voices = window.speechSynthesis.getVoices();
+        const ptVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("pt"));
+        if (ptVoice) utter.voice = ptVoice;
+
+        utter.onstart = () => {
+          voiceStatus.textContent = "Reproduzindo narração em português...";
+        };
+        utter.onend = () => {
+          if (!isPlaying) return;
+          if (currentIndex < SCENES.length - 1) {
+            currentIndex += 1;
+            renderScene();
+            speakCurrentScene();
+          } else {
+            isPlaying = false;
+            btnPlayPause.textContent = "▶ Reproduzir Novamente";
+            voiceStatus.textContent = "Tutorial concluído.";
+          }
+        };
+        utter.onerror = () => {
+          runTimedFallback();
+        };
+        window.speechSynthesis.speak(utter);
+      } else {
+        runTimedFallback();
+      }
+    }
+
+    function runTimedFallback() {
+      voiceStatus.textContent = "Modo leitura cronometrada (sem voz do sistema)";
+      fallbackTimer = setTimeout(() => {
+        if (!isPlaying) return;
+        if (currentIndex < SCENES.length - 1) {
+          currentIndex += 1;
+          renderScene();
+          speakCurrentScene();
+        } else {
+          isPlaying = false;
+          btnPlayPause.textContent = "▶ Reproduzir Novamente";
+          voiceStatus.textContent = "Tutorial concluído.";
+        }
+      }, 9000);
+    }
+
+    function goToScene(idx, continuePlaying) {
+      currentIndex = Math.max(0, Math.min(SCENES.length - 1, idx));
+      renderScene();
+      if (continuePlaying) {
+        speakCurrentScene();
+      } else {
+        stopSpeech();
+        voiceStatus.textContent = "Pausado — clique em Reproduzir para ouvir a narração.";
+      }
+    }
+
+    btnPlayPause.addEventListener("click", () => {
+      if (isPlaying) {
+        isPlaying = false;
+        stopSpeech();
+        btnPlayPause.textContent = "▶ Retomar Tutorial";
+        voiceStatus.textContent = "Pausado.";
+      } else {
+        isPlaying = true;
+        btnPlayPause.textContent = "⏸ Pausar";
+        speakCurrentScene();
+      }
+    });
+
+    document.getElementById("btnPrev").addEventListener("click", () => {
+      goToScene(currentIndex - 1, isPlaying);
+    });
+
+    document.getElementById("btnNext").addEventListener("click", () => {
+      goToScene(currentIndex + 1, isPlaying);
+    });
+
+    document.getElementById("btnStop").addEventListener("click", () => {
+      isPlaying = false;
+      stopSpeech();
+      currentIndex = 0;
+      renderScene();
+      btnPlayPause.textContent = "▶ Reproduzir Tutorial";
+      voiceStatus.textContent = "Parado.";
+    });
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {};
+    }
+
+    renderScene();
+  </script>
+</body>
+</html>
