@@ -1021,6 +1021,147 @@ code {
   max-width: 760px;
 }
 
+/* Curadoria Científica Diária */
+.curadoria-today-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--teal-700);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.curadoria-today-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.curadoria-date-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--navy-900);
+  color: #fff;
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.curadoria-verified-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--teal-700);
+  background: var(--teal-soft);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.curadoria-today-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--navy-900);
+  margin: 0 0 8px;
+}
+
+.curadoria-meta {
+  margin: 0 0 10px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.curadoria-summary {
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+  color: var(--text);
+}
+
+.curadoria-history-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+}
+
+.curadoria-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.curadoria-history-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--navy-900);
+  margin: 0;
+}
+
+.curadoria-history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.curadoria-history-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.curadoria-history-main {
+  flex: 1;
+  min-width: 240px;
+}
+
+.curadoria-history-date {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--teal-700);
+  margin-bottom: 2px;
+}
+
+.curadoria-history-item h4 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+  color: var(--navy-900);
+}
+
+.curadoria-history-meta {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.curadoria-history-summary {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.curadoria-empty {
+  padding: 14px 16px;
+  background: var(--surface-soft);
+  border: 1px dashed var(--border-strong);
+  border-radius: 10px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
 /* Footer */
 .site-footer {
   background: var(--navy-950);
