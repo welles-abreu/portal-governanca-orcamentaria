@@ -208,12 +208,15 @@ function renderQuickMenu() {
   const countBadge = document.getElementById("projectCountBadge");
   if (!list) return;
 
+  const quickProjects = PROJECTS.filter((p) => p.id !== "pagina-profissional");
+
   if (countBadge) {
-    countBadge.textContent = `${PROJECTS.length} projetos ativos`;
+    countBadge.textContent = `${quickProjects.length} projetos em destaque`;
   }
 
-  list.innerHTML = PROJECTS.map(
-    (project) => `
+  list.innerHTML = quickProjects
+    .map(
+      (project) => `
       <li class="quick-menu-item">
         <a href="${project.primaryUrl}" target="_blank" rel="noopener noreferrer">
           <span>
@@ -224,7 +227,8 @@ function renderQuickMenu() {
         </a>
       </li>
     `
-  ).join("");
+    )
+    .join("");
 }
 
 let activeCategory = "Todos";
