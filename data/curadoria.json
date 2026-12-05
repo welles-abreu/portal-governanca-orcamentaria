@@ -1,0 +1,16 @@
+{
+  "ultima_atualizacao": "2026-12-05T10:26:31-03:00",
+  "fonte_verificacao": "Crossref REST API & OpenAlex",
+  "hoje": {
+    "data": "2026-12-05",
+    "titulo": "Budgetary governance and accountability in public sector organisations: An institutional and critical realism approach",
+    "autores": "Jean Claude Mutiganda",
+    "periodico": "Critical Perspectives on Accounting",
+    "ano": 2013,
+    "doi": "10.1016/j.cpa.2013.08.003",
+    "url": "https://doi.org/10.1016/j.cpa.2013.08.003",
+    "resumo": "O artigo analisa como mecanismos institucionalizados de governança orçamentária e políticas fiscais moldam a accountability entre gestores e atores políticos em organizações do setor público, utilizando uma abordagem institucional e de realismo crítico.",
+    "verificado_em": "Crossref API (HTTP 200)"
+  },
+  "historico": []
+}
