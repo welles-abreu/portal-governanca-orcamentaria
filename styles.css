@@ -1162,6 +1162,54 @@ code {
   color: var(--text-muted);
 }
 
+/* Aviso LGPD */
+.lgpd-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--navy-900);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.lgpd-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--navy-900);
+  margin: 0 0 16px;
+}
+.lgpd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.lgpd-item {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.lgpd-item strong {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--navy-900);
+  margin-bottom: 4px;
+}
+.lgpd-item p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+}
+.lgpd-item a {
+  color: var(--blue-600);
+  font-weight: 600;
+  text-decoration: underline;
+}
+@media (max-width: 720px) {
+  .lgpd-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Footer */
 .site-footer {
   background: var(--navy-950);
