@@ -124,6 +124,28 @@ const PROJECTS = [
       "Auditoria em tempo real dos pisos constitucionais do Art. 42 do ADCT (50% Nordeste e 20% Centro-Oeste), com alternância explícita de denominador (Total Geral vs. Somente Regionalizado).",
     designHighlight:
       "Zero dependências externas, resumo executivo em linguagem simples ('glossário em 1 minuto'), barras de meta constitucional e gráfico SVG comparativo de estágios."
+  },
+  {
+    id: "observatorio-orcamento-cidadao",
+    title: "Observatório Orçamentário Cidadão — Transparência Multi-Esfera",
+    shortLabel: "Observatório Orçamentário",
+    category: "Dados & Políticas Públicas",
+    status: "Atualização Diária • Federal, Estadual & Municipal",
+    accent: "#0B4F6C",
+    primaryUrl: "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+    primaryCta: "Acessar Observatório",
+    secondaryLinks: [
+      { label: "Relatório Diário", url: "https://welles-abreu.github.io/observatorio-orcamento-cidadao/#relatorios" },
+      { label: "Repositório GitHub", url: "https://github.com/welles-abreu/observatorio-orcamento-cidadao" }
+    ],
+    summary:
+      "Painel integrado de transparência orçamentária nas esferas Federal, Estadual e Municipal, cruzando execução orçamentária, contratações públicas e emendas parlamentares com foco estritamente técnico e apartidário.",
+    dataHighlight:
+      "Integra diariamente SICONFI/Tesouro Nacional (órgãos, UOs e ações), PNCP (contratações e favorecidos) e Emendas Parlamentares (RP6/RP7/RP8), com checagem automática de inconsistências.",
+    governanceHighlight:
+      "Tradução simplificada para a sociedade civil, glossário cidadão e repositório histórico de relatórios executivos diários com links permanentes para accountability local e nacional.",
+    designHighlight:
+      "Painel interativo em 5 visões (Orçamento, Contratações, Emendas, Análises Cruzadas e Repositório Diário), filtros por esfera/UF/município e exportação CSV."
   }
 ];
 
