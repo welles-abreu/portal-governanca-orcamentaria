@@ -428,33 +428,33 @@ const PROJECTS = [
     ],
     pt: {
       title: "Painel de Transparência Orçamentária — Observatório Cidadão",
-      shortLabel: "Transparência Orçamentária (Fed/Est/Mun)",
+      shortLabel: "Transparência Orçamentária Federal",
       category: "Dados & Políticas Públicas",
       status: "Atualização Diária • 2020–2026",
       primaryCta: "Abrir Observatório",
       summary:
-        "Painel público e apartidário de transparência orçamentária nas três esferas da Federação (União, Estados/DF e Municípios), com cruzamento diário de execução fiscal, contratações públicas e emendas parlamentares.",
+        "Painel público e apartidário de transparência orçamentária com dados exclusivamente do orçamento federal (União), com cruzamento diário de execução fiscal, contratações públicas e emendas parlamentares.",
       dataHighlight:
         "Integra SICONFI/Tesouro (RREO), PNCP (pregões, dispensas e inexigibilidades), emendas (RP6, RP7, RP8, Transferência Especial), convênios, diárias, consultorias e 13 despesas temáticas (2020–2026).",
       governanceHighlight:
         "Análise cruzada automática de baixa liquidação (Liquidado/Empenhado), concentração de contratações diretas e geração de relatórios executivos diários permanentes (#relatorio/YYYY-MM-DD).",
       designHighlight:
-        "Filtros por ano, esfera, UF, município, temática e instrumento, gráficos Chart.js, glossário integrado, infográfico de IA Agêntica e automação diária via GitHub Actions."
+        "Filtros por ano, UF, município, temática e instrumento, gráficos Chart.js, glossário integrado, infográfico de IA Agêntica e automação diária via GitHub Actions."
     },
     en: {
       title: "Budget Transparency Dashboard — Citizen Observatory",
-      shortLabel: "Budget Transparency (Fed/State/Mun)",
+      shortLabel: "Federal Budget Transparency",
       category: "Data & Public Policy",
       status: "Daily Update • 2020–2026",
       primaryCta: "Open Observatory",
       summary:
-        "Public, non-partisan budget transparency dashboard across all three levels of government in Brazil (Federal, State/DF, and Municipal), cross-referencing fiscal execution, public procurement, and parliamentary earmarks daily.",
+        "Public, non-partisan budget transparency dashboard with data exclusively from the Brazilian federal budget, cross-referencing fiscal execution, public procurement, and parliamentary earmarks daily.",
       dataHighlight:
         "Integrates SICONFI/Treasury (RREO), PNCP (tenders and direct contracts), parliamentary earmarks (RP6–RP8, Special Transfers), grants, per diems, consultancies, and 13 thematic spending areas (2020–2026).",
       governanceHighlight:
         "Automated cross-source checks for low execution ratios (Liquidated/Committed), direct-contracting concentration, and permanent daily executive reports (#relatorio/YYYY-MM-DD).",
       designHighlight:
-        "Multi-dimensional filters (year, level, state, municipality, theme, instrument), Chart.js visualizations, built-in glossary, Agentic AI infographic, and daily GitHub Actions automation."
+        "Multi-dimensional filters (year, state, municipality, theme, instrument), Chart.js visualizations, built-in glossary, Agentic AI infographic, and daily GitHub Actions automation."
     }
   }
 ];
