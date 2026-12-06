@@ -2,8 +2,9 @@ name: Atualização Diária do Portal de Governança Orçamentária
 
 on:
   schedule:
-    # 08:30 America/Sao_Paulo (11:30 UTC) todos os dias
-    - cron: "30 11 * * *"
+    # Janela principal (07:00 BRT) e redundância idempotente (11:00 BRT)
+    - cron: "0 10 * * *"
+    - cron: "0 14 * * *"
   workflow_dispatch:
 
 permissions:
