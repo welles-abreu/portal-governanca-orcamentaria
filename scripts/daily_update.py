@@ -52,6 +52,11 @@ LINKED_REPOS = [
         "repo": "welles-abreu/painel-irrigacao-midr-2026",
         "url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
     },
+    {
+        "id": "observatorio-orcamento-cidadao",
+        "repo": "welles-abreu/observatorio-orcamento-cidadao",
+        "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+    },
 ]
 
 
