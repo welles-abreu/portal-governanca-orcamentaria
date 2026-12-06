@@ -1,16 +1,29 @@
 {
-  "ultima_atualizacao": "2026-12-05T10:26:31-03:00",
+  "ultima_atualizacao": "2026-12-06T16:22:48-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-05",
-    "titulo": "Budgetary governance and accountability in public sector organisations: An institutional and critical realism approach",
-    "autores": "Jean Claude Mutiganda",
-    "periodico": "Critical Perspectives on Accounting",
-    "ano": 2013,
-    "doi": "10.1016/j.cpa.2013.08.003",
-    "url": "https://doi.org/10.1016/j.cpa.2013.08.003",
-    "resumo": "O artigo analisa como mecanismos institucionalizados de governança orçamentária e políticas fiscais moldam a accountability entre gestores e atores políticos em organizações do setor público, utilizando uma abordagem institucional e de realismo crítico.",
-    "verificado_em": "Crossref API (HTTP 200)"
+    "data": "2026-12-06",
+    "titulo": "Social Capital: Implications for Development Theory, Research, and Policy",
+    "autores": "M. Woolcock, D. Narayan",
+    "periodico": "The World Bank Research Observer",
+    "ano": 2000,
+    "doi": "10.1093/wbro/15.2.225",
+    "url": "https://doi.org/10.1093/wbro/15.2.225",
+    "resumo": "Resumo (original): In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
+    "resumo_en": "In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
+    "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
-  "historico": []
+  "historico": [
+    {
+      "data": "2026-12-05",
+      "titulo": "Budgetary governance and accountability in public sector organisations: An institutional and critical realism approach",
+      "autores": "Jean Claude Mutiganda",
+      "periodico": "Critical Perspectives on Accounting",
+      "ano": 2013,
+      "doi": "10.1016/j.cpa.2013.08.003",
+      "url": "https://doi.org/10.1016/j.cpa.2013.08.003",
+      "resumo": "O artigo analisa como mecanismos institucionalizados de governança orçamentária e políticas fiscais moldam a accountability entre gestores e atores políticos em organizações do setor público, utilizando uma abordagem institucional e de realismo crítico.",
+      "verificado_em": "Crossref API (HTTP 200)"
+    }
+  ]
 }
