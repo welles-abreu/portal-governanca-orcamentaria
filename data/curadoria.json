@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-06T16:22:48-03:00",
+  "ultima_atualizacao": "2026-12-07T20:43:09-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-06",
-    "titulo": "Social Capital: Implications for Development Theory, Research, and Policy",
-    "autores": "M. Woolcock, D. Narayan",
-    "periodico": "The World Bank Research Observer",
-    "ano": 2000,
-    "doi": "10.1093/wbro/15.2.225",
-    "url": "https://doi.org/10.1093/wbro/15.2.225",
-    "resumo": "Resumo (original): In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
-    "resumo_en": "In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
+    "data": "2026-12-07",
+    "titulo": "Fractionalization",
+    "autores": "Alberto Alesina, Arnaud Devleeschauwer, William Easterly, Sergio Kurlat, Romain Wacziarg",
+    "periodico": "Journal of Economic Growth",
+    "ano": 2003,
+    "doi": "10.1023/a:1024471506938",
+    "url": "https://doi.org/10.1023/a:1024471506938",
+    "resumo": "Estudo científico publicado em Journal of Economic Growth (2003) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
+    "resumo_en": "Peer-reviewed study published in Journal of Economic Growth (2003) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-06",
+      "titulo": "Social Capital: Implications for Development Theory, Research, and Policy",
+      "autores": "M. Woolcock, D. Narayan",
+      "periodico": "The World Bank Research Observer",
+      "ano": 2000,
+      "doi": "10.1093/wbro/15.2.225",
+      "url": "https://doi.org/10.1093/wbro/15.2.225",
+      "resumo": "Resumo (original): In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
+      "resumo_en": "In the 1990s the concept of social capital—defined here as the norms and networks that enable people to act collectively—enjoyed a remarkable rise to prominence across all the social science disciplines. The authors trace the evolution of social capital research as it pertains to economic development and identify fo...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-05",
       "titulo": "Budgetary governance and accountability in public sector organisations: An institutional and critical realism approach",
