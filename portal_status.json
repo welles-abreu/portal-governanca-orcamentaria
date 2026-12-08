@@ -1,7 +1,7 @@
 {
-  "verified_at": "2026-12-07T20:56:43-03:00",
-  "date": "2026-12-07",
-  "total_projects": 2,
+  "verified_at": "2026-12-08T18:59:59-03:00",
+  "date": "2026-12-08",
+  "total_projects": 3,
   "alerts_count": 0,
   "alerts": [],
   "projects": [
@@ -19,7 +19,7 @@
       "github": {
         "repo": "welles-abreu/welles-abreu.github.io",
         "last_commit_at": "2026-12-05T14:09:28Z",
-        "hours_since_commit": 57.8,
+        "hours_since_commit": 79.8,
         "last_workflow": {
           "name": "pages build and deployment",
           "status": "completed",
@@ -43,12 +43,36 @@
       "github": {
         "repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
         "last_commit_at": "2026-12-05T14:01:48Z",
-        "hours_since_commit": 57.9,
+        "hours_since_commit": 80.0,
         "last_workflow": {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "updated_at": "2026-12-05T14:02:30Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "observatorio-orcamento-cidadao",
+      "title": "Painel de Transparência Orçamentária — Observatório Cidadão",
+      "declared_status": "Atualização Diária • 2020–2026",
+      "primary_url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+      "github_repo": "welles-abreu/observatorio-orcamento-cidadao",
+      "daily_expected": true,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/observatorio-orcamento-cidadao",
+        "last_commit_at": "2026-12-08T21:05:57Z",
+        "hours_since_commit": 0.9,
+        "last_workflow": {
+          "name": "Atualização Diária de Transparência Orçamentária",
+          "status": "completed",
+          "conclusion": "failure",
+          "updated_at": "2026-12-08T21:06:03Z"
         }
       },
       "fresh_ok": true
