@@ -2,7 +2,7 @@
 """
 Rotina diária automática de atualização do Portal de Governança Orçamentária:
 1. Curadoria Científica Diária (OpenAlex + verificação estrita Crossref API, sem repetições).
-2. Monitoramento diário de status e última atualização dos 4 projetos vinculados no GitHub.
+2. Monitoramento diário de status e última atualização dos 7 projetos vinculados no GitHub.
 Usa apenas biblioteca padrão do Python (zero dependências externas).
 """
 
@@ -56,6 +56,16 @@ LINKED_REPOS = [
         "id": "observatorio-orcamento-cidadao",
         "repo": "welles-abreu/observatorio-orcamento-cidadao",
         "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+    },
+    {
+        "id": "painel-ana-fonte1016",
+        "repo": "welles-abreu/painel-ana-fonte1016",
+        "url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
+    },
+    {
+        "id": "painel-cfurh-fonte1066",
+        "repo": "welles-abreu/painel-cfurh-fonte1066/",
+        "url": "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
     },
 ]
 
