@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-07T20:43:09-03:00",
+  "ultima_atualizacao": "2026-12-08T00:24:43-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-07",
-    "titulo": "Fractionalization",
-    "autores": "Alberto Alesina, Arnaud Devleeschauwer, William Easterly, Sergio Kurlat, Romain Wacziarg",
-    "periodico": "Journal of Economic Growth",
-    "ano": 2003,
-    "doi": "10.1023/a:1024471506938",
-    "url": "https://doi.org/10.1023/a:1024471506938",
-    "resumo": "Estudo científico publicado em Journal of Economic Growth (2003) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
-    "resumo_en": "Peer-reviewed study published in Journal of Economic Growth (2003) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+    "data": "2026-12-08",
+    "titulo": "New Public Management Is Dead--Long Live Digital-Era Governance",
+    "autores": "P. Dunleavy",
+    "periodico": "Journal of Public Administration Research and Theory",
+    "ano": 2005,
+    "doi": "10.1093/jopart/mui057",
+    "url": "https://doi.org/10.1093/jopart/mui057",
+    "resumo": "Resumo (original): The “new public management” (NPM) wave in public sector organizational change was founded on themes of disaggregation, competition, and incentivization. Although its effects are still working through in countries new to NPM, this wave has now largely stalled or been reversed in some key “leading-edge” countries. Thi...",
+    "resumo_en": "The “new public management” (NPM) wave in public sector organizational change was founded on themes of disaggregation, competition, and incentivization. Although its effects are still working through in countries new to NPM, this wave has now largely stalled or been reversed in some key “leading-edge” countries. Thi...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-07",
+      "titulo": "Fractionalization",
+      "autores": "Alberto Alesina, Arnaud Devleeschauwer, William Easterly, Sergio Kurlat, Romain Wacziarg",
+      "periodico": "Journal of Economic Growth",
+      "ano": 2003,
+      "doi": "10.1023/a:1024471506938",
+      "url": "https://doi.org/10.1023/a:1024471506938",
+      "resumo": "Estudo científico publicado em Journal of Economic Growth (2003) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
+      "resumo_en": "Peer-reviewed study published in Journal of Economic Growth (2003) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-06",
       "titulo": "Social Capital: Implications for Development Theory, Research, and Policy",
