@@ -28,7 +28,7 @@ const UI_I18N = {
     "quickMenu.badge": "Menu Rápido",
     "quickMenu.note":
       "Portal em evolução contínua: novos painéis, estudos e ferramentas serão incorporados diretamente neste menu.",
-    "metrics.openData": "Dados Públicos Abertos (SIOP, SICONFI, PNCP, Compras.gov, ANA, IBGE)",
+    "metrics.openData": "Dados Públicos Abertos (SIOP, SICONFI, PNCP, Compras.gov, ANA, ANEEL, IBGE)",
     "metrics.pillarsTitle": "4 Pilares",
     "metrics.pillarsDesc":
       "Orçamento Aberto, Transparência, Estratégia e Liderança visando melhorar a Governança Pública",
@@ -91,7 +91,7 @@ const UI_I18N = {
     "sources.title": "Consulta aos Dados e Fontes Oficiais (Auditabilidade Completa)",
     "sources.portalTitle": "Dados & Código deste Portal",
     "sources.curationTitle": "Fontes da Curadoria Científica",
-    "sources.govTitle": "Fontes Oficiais dos Painéis (SIOP, Compras, ANA, IBGE)",
+    "sources.govTitle": "Fontes Oficiais dos Painéis (SIOP, SICONFI, PNCP, ANA, ANEEL, IBGE)",
     "sources.reposTitle": "Bases Tratadas dos Projetos Vinculados",
     "lgpd.kicker": "Lei nº 13.709/2018 • Privacy by Design",
     "lgpd.title": "Aviso de Privacidade e Conformidade com a LGPD",
@@ -135,7 +135,7 @@ const UI_I18N = {
     "quickMenu.badge": "Quick Menu",
     "quickMenu.note":
       "Continuously evolving portal: new dashboards, studies, and tools will be incorporated directly into this menu.",
-    "metrics.openData": "Open Public Data (SIOP, SICONFI, PNCP, Compras.gov, ANA, IBGE)",
+    "metrics.openData": "Open Public Data (SIOP, SICONFI, PNCP, Compras.gov, ANA, ANEEL, IBGE)",
     "metrics.pillarsTitle": "4 Pillars",
     "metrics.pillarsDesc":
       "Open Budgeting, Transparency, Strategy and Leadership aimed at improving Public Governance",
@@ -198,7 +198,7 @@ const UI_I18N = {
     "sources.title": "Data & Official Sources Consultation (Full Auditability)",
     "sources.portalTitle": "Portal Data & Code",
     "sources.curationTitle": "Scientific Curation Sources",
-    "sources.govTitle": "Official Government Data Sources (SIOP, Compras, ANA, IBGE)",
+    "sources.govTitle": "Official Government Data Sources (SIOP, SICONFI, PNCP, ANA, ANEEL, IBGE)",
     "sources.reposTitle": "Processed Datasets of Linked Projects",
     "lgpd.kicker": "Law No. 13,709/2018 (LGPD) • Privacy by Design",
     "lgpd.title": "Privacy Notice & LGPD Compliance",
@@ -455,6 +455,85 @@ const PROJECTS = [
         "Automated cross-source checks for low execution ratios (Liquidated/Committed), direct-contracting concentration, and permanent daily executive reports (#relatorio/YYYY-MM-DD).",
       designHighlight:
         "Multi-dimensional filters (year, state, municipality, theme, instrument), Chart.js visualizations, built-in glossary, Agentic AI infographic, and daily GitHub Actions automation."
+    }
+  },
+  {
+    id: "painel-ana-fonte1016",
+    accent: "#0369A1",
+    primaryUrl: "https://welles-abreu.github.io/painel-ana-fonte1016/",
+    secondaryLinks: [
+      { label: { pt: "Dados Abertos", en: "Open Data" }, url: "https://github.com/welles-abreu/painel-ana-fonte1016/tree/main/data" },
+      { label: { pt: "Repositório GitHub", en: "GitHub Repo" }, url: "https://github.com/welles-abreu/painel-ana-fonte1016" }
+    ],
+    pt: {
+      title: "Observatório da Fonte 1016 — Cobrança pelo Uso da Água (ANA)",
+      shortLabel: "Fonte 1016 — Cobrança / ANA (2017–2026)",
+      category: "Dados & Políticas Públicas",
+      status: "Atualização Diária • SIOP",
+      primaryCta: "Abrir Painel Fonte 1016",
+      summary:
+        "Painel interativo, auditoria de 10 anos e simulador cidadão sobre a Fonte Orçamentária 1016 (antiga 116) e os repasses da Cobrança pelo Uso de Recursos Hídricos às Entidades Delegatárias, sob gestão da ANA.",
+      dataHighlight:
+        "Série histórica 2017–2026 da Ação 00LX no SIOP SPARQL (R$ 1,104 bi em dotação atual, 95,86% empenhados), expansão de 4 para 8 bacias federais e fluxo do superávit (Fonte 316 → 3016).",
+      governanceHighlight:
+        "Auditoria matemática ao centavo (R$ 0,00 de divergência) do corte de 30,00% pela EC nº 135/2024 (DRU) na LOA 2025 (-R$ 46,97 mi) e verificação de ausência de retenção em Reserva 0Z00.",
+      designHighlight:
+        "6 abas interativas (Painel, Auditoria, Infográfico Multiagêntico, Relatório PDF, Guia Visual e Dados Abertos), gráficos Chart.js, simulador R$ 100 e rotina diária no GitHub Actions."
+    },
+    en: {
+      title: "Source 1016 Observatory — Water Use Charges (ANA)",
+      shortLabel: "Source 1016 — Water Charges / ANA (2017–2026)",
+      category: "Data & Public Policy",
+      status: "Daily Update • SIOP",
+      primaryCta: "Open Source 1016 Dashboard",
+      summary:
+        "Interactive dashboard, 10-year audit, and citizen simulator tracking Federal Budget Source 1016 (formerly 116) and Water Use Charge transfers to Basin Agencies under ANA management.",
+      dataHighlight:
+        "2017–2026 historical series for Action 00LX via SIOP SPARQL (R$ 1.104B updated budget, 95.86% committed), expansion from 4 to 8 federal river basins, and surplus tracking (Source 316 → 3016).",
+      governanceHighlight:
+        "Cent-level mathematical audit (R$ 0.00 discrepancy) of the 30.00% EC 135/2024 (DRU) cut in 2025 LOA (-R$ 46.97M) and confirmation of zero immobilization in Reserve 0Z00.",
+      designHighlight:
+        "6 interactive tabs (Dashboard, Technical Audit, Multi-Agent Infographic, PDF Executive Report, Visual Guide, and Open Data), Chart.js charts, R$ 100 simulator, and daily GitHub Actions updates."
+    }
+  },
+  {
+    id: "painel-cfurh-fonte1066",
+    accent: "#0E7490",
+    primaryUrl: "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
+    secondaryLinks: [
+      { label: { pt: "Vídeo Tutorial", en: "Video Tutorial" }, url: "https://github.com/welles-abreu/painel-cfurh-fonte1066/blob/main/assets/tutorial_painel_fonte1066.mp4" },
+      { label: { pt: "Dados Abertos", en: "Open Data" }, url: "https://github.com/welles-abreu/painel-cfurh-fonte1066/tree/main/data" },
+      { label: { pt: "Repositório GitHub", en: "GitHub Repo" }, url: "https://github.com/welles-abreu/painel-cfurh-fonte1066" }
+    ],
+    pt: {
+      title: "Observatório da Fonte 1066 & CFURH (2017–2026)",
+      shortLabel: "Fonte 1066 & CFURH (2017–2026)",
+      category: "Dados & Políticas Públicas",
+      status: "Atualização Diária • SIOP & ANEEL",
+      primaryCta: "Abrir Painel Fonte 1066",
+      summary:
+        "Painel interativo, auditoria técnica de 10 anos e simulador cidadão sobre a Compensação Financeira pela Utilização de Recursos Hídricos (CFURH) e a execução da Fonte Orçamentária 1066 no Orçamento Federal.",
+      dataHighlight:
+        "Cruza dados abertos da ANEEL (arrecadação de R$ 2,62 bi na LOA 2026) com SIOP SPARQL (Ação 20VS — PNRH e Reserva 0Z00 na UO 53101) de 2017 a 2026 + PLOA 2027.",
+      governanceHighlight:
+        "Auditoria ao centavo do rateio legal da CFURH, impacto da DRU de 30% (EC nº 135/2024) e diagnóstico da retenção de 99,18% na Reserva 0Z00 em 2026 (99,75% no PLOA 2027) sob a LC nº 200/2023.",
+      designHighlight:
+        "6 abas interativas (Painel, Auditoria, Infográfico Multiagêntico, Relatório PDF, Vídeo Tutorial em HD e Dados Abertos), simulador R$ 100 e atualização diária automática."
+    },
+    en: {
+      title: "Source 1066 & CFURH Observatory (2017–2026)",
+      shortLabel: "Source 1066 & CFURH (2017–2026)",
+      category: "Data & Public Policy",
+      status: "Daily Update • SIOP & ANEEL",
+      primaryCta: "Open Source 1066 Dashboard",
+      summary:
+        "Interactive dashboard, 10-year technical audit, and citizen simulator tracking Hydropower Water Compensation (CFURH) and Federal Budget Source 1066 execution.",
+      dataHighlight:
+        "Cross-references ANEEL open data (R$ 2.62B collection in 2026 LOA) with SIOP SPARQL (Action 20VS — PNRH and Reserve 0Z00 in UO 53101) across 2017–2026 + 2027 PLOA.",
+      governanceHighlight:
+        "Cent-level audit of CFURH legal revenue-sharing, 30% DRU impact (EC 135/2024), and diagnosis of 99.18% immobilization in Reserve 0Z00 in 2026 (99.75% in 2027 PLOA) under LC 200/2023.",
+      designHighlight:
+        "6 interactive tabs (Dashboard, Technical Audit, Multi-Agent Infographic, PDF Executive Report, HD Video Tutorial, and Open Data), R$ 100 simulator, and automated daily updates."
     }
   }
 ];
