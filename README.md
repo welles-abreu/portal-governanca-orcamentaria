@@ -8,6 +8,8 @@ Portal centralizado em formato de menu para acesso aos projetos de dados abertos
 3. **Operação Carro-Pipa — Transição Hídrica** — `https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/`
 4. **Painel de Irrigação — LOA 2026 (MIDR / Subfunção 607)** — `https://welles-abreu.github.io/painel-irrigacao-midr-2026/`
 5. **Observatório Orçamentário Cidadão (Orçamento Federal)** — `https://welles-abreu.github.io/observatorio-orcamento-cidadao/`
+6. **Observatório da Fonte 1016 — Cobrança pelo Uso da Água / ANA (2017–2026)** — `https://welles-abreu.github.io/painel-ana-fonte1016/`
+7. **Observatório da Fonte 1066 & CFURH (2017–2026)** — `https://welles-abreu.github.io/painel-cfurh-fonte1066/`
 
 ## Como Adicionar Novos Projetos
 Abra o arquivo `projects.js` e adicione um novo objeto ao array `PROJECTS` seguindo o modelo existente (`id`, `title`, `shortLabel`, `category`, `status`, `accent`, `primaryUrl`, `primaryCta`, `secondaryLinks`, `summary`, `dataHighlight`, `governanceHighlight`, `designHighlight`).
