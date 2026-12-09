@@ -1,5 +1,5 @@
 {
-  "ultima_verificacao": "2026-12-08T18:51:39-03:00",
+  "ultima_verificacao": "2026-12-08T21:34:58-03:00",
   "projetos": [
     {
       "id": "pagina-profissional",
@@ -27,7 +27,7 @@
       "repo": "welles-abreu/painel-irrigacao-midr-2026",
       "url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-08T01:53:25Z"
+      "ultimo_commit_github": "2026-12-08T23:30:00Z"
     },
     {
       "id": "observatorio-orcamento-cidadao",
