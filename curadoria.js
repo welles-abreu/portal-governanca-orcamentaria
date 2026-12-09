@@ -26,6 +26,20 @@ const CURADORIA_FALLBACK = {
 
 let latestCuradoriaData = CURADORIA_FALLBACK;
 
+function esc(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function safeUrl(url) {
+  const s = String(url ?? "").trim();
+  return /^https?:\/\//i.test(s) ? esc(s) : "#";
+}
+
 function formatCuradoriaDate(isoDate, lang) {
   if (!isoDate) return "";
   const parts = isoDate.split("-");
@@ -75,17 +89,17 @@ function renderCuradoria(data) {
       lang === "en" && hoje.resumo_en ? hoje.resumo_en : hoje.resumo;
     todayContainer.innerHTML = `
       <div class="curadoria-today-top">
-        <span class="curadoria-date-badge">${labels.today} • ${formatCuradoriaDate(hoje.data, lang)}</span>
-        <span class="curadoria-verified-badge">✓ ${hoje.verificado_em || "DOI Verified"}</span>
+        <span class="curadoria-date-badge">${esc(labels.today)} • ${esc(formatCuradoriaDate(hoje.data, lang))}</span>
+        <span class="curadoria-verified-badge">✓ ${esc(hoje.verificado_em || "DOI Verified")}</span>
       </div>
-      <h3>${hoje.titulo}</h3>
+      <h3>${esc(hoje.titulo)}</h3>
       <p class="curadoria-meta">
-        <strong>${labels.authors}</strong> ${hoje.autores} • <strong>${labels.journal}</strong> <em>${hoje.periodico}</em> (${hoje.ano}) • <strong>DOI:</strong> <code>${hoje.doi}</code>
+        <strong>${esc(labels.authors)}</strong> ${esc(hoje.autores)} • <strong>${esc(labels.journal)}</strong> <em>${esc(hoje.periodico)}</em> (${esc(hoje.ano)}) • <strong>DOI:</strong> <code>${esc(hoje.doi)}</code>
       </p>
-      <p class="curadoria-summary">${summaryText}</p>
+      <p class="curadoria-summary">${esc(summaryText)}</p>
       <div class="curadoria-actions">
-        <a class="btn btn-primary btn-sm" href="${hoje.url}" target="_blank" rel="noopener noreferrer">
-          ${labels.readCta}
+        <a class="btn btn-primary btn-sm" href="${safeUrl(hoje.url)}" target="_blank" rel="noopener noreferrer">
+          ${esc(labels.readCta)}
         </a>
       </div>
     `;
@@ -109,7 +123,7 @@ function renderCuradoria(data) {
     if (historico.length === 0) {
       historyContainer.innerHTML = `
         <li class="curadoria-empty">
-          <strong>${labels.emptyTitle}</strong> ${labels.emptyBody}
+          <strong>${esc(labels.emptyTitle)}</strong> ${esc(labels.emptyBody)}
         </li>
       `;
     } else {
@@ -120,13 +134,13 @@ function renderCuradoria(data) {
           return `
             <li class="curadoria-history-item">
               <div class="curadoria-history-main">
-                <span class="curadoria-history-date">${formatCuradoriaDate(item.data, lang)}</span>
-                <h4>${item.titulo}</h4>
-                <p class="curadoria-history-meta">${item.autores} • <em>${item.periodico}</em> (${item.ano})</p>
-                <p class="curadoria-history-summary">${itemSummary}</p>
+                <span class="curadoria-history-date">${esc(formatCuradoriaDate(item.data, lang))}</span>
+                <h4>${esc(item.titulo)}</h4>
+                <p class="curadoria-history-meta">${esc(item.autores)} • <em>${esc(item.periodico)}</em> (${esc(item.ano)})</p>
+                <p class="curadoria-history-summary">${esc(itemSummary)}</p>
               </div>
-              <a class="link-chip" href="${item.url}" target="_blank" rel="noopener noreferrer">
-                ${labels.readPrev}
+              <a class="link-chip" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">
+                ${esc(labels.readPrev)}
               </a>
             </li>
           `;
@@ -144,7 +158,8 @@ async function initCuradoria() {
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const data = await resp.json();
     renderCuradoria(data);
-  } catch {
+  } catch (err) {
+    console.warn("Falha ao carregar data/curadoria.json; utilizando fallback local:", err);
     renderCuradoria(CURADORIA_FALLBACK);
   }
 }

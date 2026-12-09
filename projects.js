@@ -535,6 +535,120 @@ const PROJECTS = [
       designHighlight:
         "6 interactive tabs (Dashboard, Technical Audit, Multi-Agent Infographic, PDF Executive Report, HD Video Tutorial, and Open Data), R$ 100 simulator, and automated daily updates."
     }
+  },
+  {
+    id: "00sx_2026_Alteracoes",
+    accent: "#1D4ED8",
+    primaryUrl: "https://welles-abreu.github.io/00sx_2026_Alteracoes/",
+    secondaryLinks: [
+      { label: { pt: "Repositório GitHub", en: "GitHub Repo" }, url: "https://github.com/welles-abreu/00sx_2026_Alteracoes" }
+    ],
+    pt: {
+      title: "Painel 00SX — Alterações Orçamentárias (LOA 2026)",
+      shortLabel: "00SX Alterações 2026",
+      category: "Dados & Políticas Públicas",
+      status: "Publicado • SIOP & SIAFI",
+      primaryCta: "Abrir Painel 00SX",
+      summary:
+        "Monitoramento interativo das alterações orçamentárias e créditos adicionais da Ação 00SX no exercício de 2026, com filtros por órgão, unidade orçamentária e modalidade.",
+      dataHighlight:
+        "Consolida registros oficiais do SIOP e SIAFI para a Ação 00SX no exercício financeiro de 2026, com detalhamento por ato legal e dotação atualizada.",
+      governanceHighlight:
+        "Amplia a transparência sobre remanejamentos e suplementações orçamentárias, permitindo rastreabilidade cidadã e análise técnica de alterações na LOA.",
+      designHighlight:
+        "Tabela ordenável, busca instantânea, indicadores consolidados e interface responsiva estática de carregamento rápido."
+    },
+    en: {
+      title: "00SX Dashboard — Budget Amendments (2026 LOA)",
+      shortLabel: "00SX Amendments 2026",
+      category: "Data & Public Policy",
+      status: "Published • SIOP & SIAFI",
+      primaryCta: "Open 00SX Dashboard",
+      summary:
+        "Interactive monitoring of budget amendments and supplementary credits for Action 00SX in FY 2026, with filters by agency, budget unit, and modality.",
+      dataHighlight:
+        "Consolidates official SIOP and SIAFI records for Action 00SX in FY 2026, detailing legal instruments and updated appropriations.",
+      governanceHighlight:
+        "Enhances transparency over budget reallocations and supplementary credits, enabling citizen traceability and technical analysis of LOA changes.",
+      designHighlight:
+        "Sortable table, instant search, consolidated KPIs, and fast-loading responsive static interface."
+    }
+  },
+  {
+    id: "midr-governanca-apresentacao",
+    accent: "#0F766E",
+    primaryUrl: "https://welles-abreu.github.io/midr-governanca-apresentacao/",
+    secondaryLinks: [
+      { label: { pt: "Repositório GitHub", en: "GitHub Repo" }, url: "https://github.com/welles-abreu/midr-governanca-apresentacao" }
+    ],
+    pt: {
+      title: "Governança Orçamentária no MIDR — Apresentação Executiva",
+      shortLabel: "MIDR Governança",
+      category: "Gestão & Governança",
+      status: "Publicado • Apresentação",
+      primaryCta: "Ver Apresentação",
+      summary:
+        "Apresentação executiva interativa sobre governança orçamentária, alinhamento estratégico e monitoramento da execução no Ministério da Integração e do Desenvolvimento Regional (MIDR).",
+      dataHighlight:
+        "Estrutura indicadores de execução, governança de programas finalísticos e diagnóstico institucional do ciclo orçamentário no âmbito do MIDR.",
+      governanceHighlight:
+        "Sintetiza práticas de governança pública voltadas à efetividade do gasto, coordenação interinstitucional e prestação de contas.",
+      designHighlight:
+        "Slides web interativos com navegação por teclado, síntese visual e foco executivo."
+    },
+    en: {
+      title: "Budget Governance at MIDR — Executive Presentation",
+      shortLabel: "MIDR Governance",
+      category: "Management & Governance",
+      status: "Published • Presentation",
+      primaryCta: "Open Presentation",
+      summary:
+        "Interactive executive presentation on budget governance, strategic alignment, and execution monitoring at the Ministry of Integration and Regional Development (MIDR).",
+      dataHighlight:
+        "Structures execution indicators, program governance, and institutional diagnostics of the budget cycle within MIDR.",
+      governanceHighlight:
+        "Synthesizes public governance practices aimed at spending effectiveness, inter-institutional coordination, and accountability.",
+      designHighlight:
+        "Interactive web slides with keyboard navigation, visual synthesis, and executive focus."
+    }
+  },
+  {
+    id: "midr-relatorio-setorial-ploa2027",
+    accent: "#B45309",
+    primaryUrl: "https://welles-abreu.github.io/midr-relatorio-setorial-ploa2027/",
+    secondaryLinks: [
+      { label: { pt: "Repositório GitHub", en: "GitHub Repo" }, url: "https://github.com/welles-abreu/midr-relatorio-setorial-ploa2027" }
+    ],
+    pt: {
+      title: "Relatório Setorial MIDR — PLOA 2027",
+      shortLabel: "MIDR PLOA 2027",
+      category: "Dados & Políticas Públicas",
+      status: "Publicado • PLOA 2027",
+      primaryCta: "Abrir Relatório",
+      summary:
+        "Análise técnica setorial do Projeto de Lei Orçamentária Anual (PLOA) 2027 para o Ministério da Integração e do Desenvolvimento Regional, com foco em prioridades e restrições fiscais.",
+      dataHighlight:
+        "Examina dotações propostas no PLOA 2027 por programa, ação e unidade orçamentária do MIDR em comparação à série recente.",
+      governanceHighlight:
+        "Apoia o planejamento setorial e o debate legislativo qualificado sobre investimentos regionais, segurança hídrica e defesa civil.",
+      designHighlight:
+        "Relatório web navegável com quadros analíticos, indicadores comparativos e layout preparado para leitura e impressão."
+    },
+    en: {
+      title: "MIDR Sectoral Report — 2027 PLOA",
+      shortLabel: "MIDR 2027 PLOA",
+      category: "Data & Public Policy",
+      status: "Published • 2027 PLOA",
+      primaryCta: "Open Report",
+      summary:
+        "Sectoral technical analysis of the 2027 Annual Budget Bill (PLOA) for the Ministry of Integration and Regional Development, focusing on priorities and fiscal constraints.",
+      dataHighlight:
+        "Examines proposed 2027 PLOA appropriations by program, action, and budget unit within MIDR compared to recent fiscal years.",
+      governanceHighlight:
+        "Supports sectoral planning and informed legislative debate on regional investments, water security, and civil defense.",
+      designHighlight:
+        "Navigable web report with analytical tables, comparative indicators, and print-ready layout."
+    }
   }
 ];
 

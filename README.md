@@ -1,18 +1,50 @@
 # Portal de Governança Orçamentária — Welles Matias de Abreu
 
-Portal centralizado em formato de menu para acesso aos projetos de dados abertos, inovação orçamentária, políticas públicas e produção acadêmica de **Welles Matias de Abreu**.
+Portal centralizado para acesso aos projetos de dados abertos, inovação orçamentária, políticas públicas, curadoria científica diária e produção acadêmica de **Welles Matias de Abreu**.
 
-## Projetos Centralizados
-1. **Minha Página Profissional e Acadêmica** — `https://welles-abreu.github.io/`
-2. **ECO-SOF (Prêmio SOF)** — `https://welles-abreu.github.io/eco-sof-premio-sof/dashboard/index.html`
-3. **Operação Carro-Pipa — Transição Hídrica** — `https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/`
-4. **Painel de Irrigação — LOA 2026 (MIDR / Subfunção 607)** — `https://welles-abreu.github.io/painel-irrigacao-midr-2026/`
-5. **Observatório Orçamentário Cidadão (Orçamento Federal)** — `https://welles-abreu.github.io/observatorio-orcamento-cidadao/`
-6. **Observatório da Fonte 1016 — Cobrança pelo Uso da Água / ANA (2017–2026)** — `https://welles-abreu.github.io/painel-ana-fonte1016/`
-7. **Observatório da Fonte 1066 & CFURH (2017–2026)** — `https://welles-abreu.github.io/painel-cfurh-fonte1066/`
+- **URL ao vivo:** https://welles-abreu.github.io/portal-governanca-orcamentaria/
+- **Infográfico:** https://welles-abreu.github.io/portal-governanca-orcamentaria/infografico.html
+- **Vídeo Tutorial:** https://welles-abreu.github.io/portal-governanca-orcamentaria/video_tutorial.html
+- **Repositório:** https://github.com/welles-abreu/portal-governanca-orcamentaria
+
+## Recursos do Portal
+
+- **Catálogo bilíngue (PT/EN)** com busca e filtro por categoria (`projects.js`).
+- **Curadoria Científica Diária** verificada via Crossref REST API e OpenAlex (`curadoria.js` + `data/curadoria.json`), sem repetições.
+- **Infográfico de Arquitetura Agêntica** (`infografico.html`) e **Vídeo Tutorial interativo narrado** (`video_tutorial.html`).
+- **Acessibilidade e SEO:** skip-links, `:focus-visible`, Open Graph, Twitter Cards, `robots.txt`, `sitemap.xml` e `favicon.svg`.
+
+## Stack
+
+- HTML5 semântico, CSS3 responsivo (`styles.css`), JavaScript Vanilla ES6+ (`projects.js`, `curadoria.js`)
+- Automação diária via PowerShell (`update_curadoria_diaria.ps1`) / GitHub Actions e APIs OpenAlex & Crossref
+- Hospedagem estática no GitHub Pages
+
+## Estrutura do Projeto
+
+```text
+.
+├── assets/                     # Retrato e ativos visuais
+├── data/curadoria.json         # Base da curadoria científica diária
+├── scripts/                    # Scripts auxiliares de atualização
+├── index.html                  # Portal principal bilíngue
+├── infografico.html            # Infográfico da arquitetura agêntica
+├── video_tutorial.html         # Tutorial narrado em pt-BR
+├── projects.js                 # Catálogo PROJECTS, conceitos e i18n
+├── curadoria.js                # Renderização segura da curadoria diária
+├── styles.css                  # Design system e responsividade
+├── update_curadoria_diaria.ps1 # Rotina de atualização diária (Crossref/OpenAlex)
+├── favicon.svg                 # Ícone SVG do portal
+├── robots.txt                  # Regras de indexação
+├── sitemap.xml                 # Mapa do site
+├── LICENSE                     # Licença MIT (2026 Welles Matias de Abreu)
+└── README.md                   # Documentação
+```
 
 ## Como Adicionar Novos Projetos
-Abra o arquivo `projects.js` e adicione um novo objeto ao array `PROJECTS` seguindo o modelo existente (`id`, `title`, `shortLabel`, `category`, `status`, `accent`, `primaryUrl`, `primaryCta`, `secondaryLinks`, `summary`, `dataHighlight`, `governanceHighlight`, `designHighlight`).
 
-## Execução Local e Publicação
-- O portal é 100% estático (HTML/CSS/JS), funcionando diretamente via `index.html` ou hospedado em **GitHub Pages**.
+Edite `projects.js` e adicione um novo objeto ao array `PROJECTS` seguindo o modelo bilíngue existente (`id`, `accent`, `primaryUrl`, `secondaryLinks`, `pt`, `en`).
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.

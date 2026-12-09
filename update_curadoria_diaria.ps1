@@ -12,9 +12,13 @@ param(
 )
 
 $ErrorActionPreference = "Continue"
-$root = "C:\Users\Adm\.gemini\antigravity\scratch\portal-governanca-orcamentaria"
+$root = $PSScriptRoot
 $jsonPath = Join-Path $root "data\curadoria.json"
-$gh = "C:\Program Files\GitHub CLI\gh.exe"
+$ghCmd = Get-Command gh -ErrorAction SilentlyContinue
+if (-not $ghCmd) {
+    throw "GitHub CLI ('gh') não encontrado no PATH."
+}
+$gh = $ghCmd.Source
 $owner = "welles-abreu"
 $repo = "portal-governanca-orcamentaria"
 
