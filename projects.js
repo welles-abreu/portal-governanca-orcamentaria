@@ -273,7 +273,7 @@ const PROJECTS = [
       title: "ECO-SOF — Radar Inteligente de Eficiência do Custeio",
       shortLabel: "Projeto Inovador (ECO-SOF)",
       category: "Inovação & Eficiência",
-      status: "Prêmio SOF • Multi-Agente",
+      status: "Dados Abertos • Multi-Agente",
       primaryCta: "Abrir Painel ECO-SOF",
       summary:
         "Solução inovadora de Spending Review que cruza execução orçamentária do SIOP (Ação 2000 / GND 3) com preços reais de compras no Compras.gov.br (CATMAT) para identificar espaço fiscal realocável com 0% de corte em políticas finalísticas.",
@@ -288,7 +288,7 @@ const PROJECTS = [
       title: "ECO-SOF — Smart Administrative Spending Efficiency Radar",
       shortLabel: "Innovation Project (ECO-SOF)",
       category: "Innovation & Efficiency",
-      status: "SOF Award • Multi-Agent",
+      status: "Open Data • Multi-Agent",
       primaryCta: "Open ECO-SOF Dashboard",
       summary:
         "Innovative Spending Review solution cross-referencing federal budget execution (SIOP Ação 2000 / GND 3) with actual procurement prices (Compras.gov.br / CATMAT) to uncover reallocatable fiscal space with 0% cuts to citizen-facing public policies.",
