@@ -1,78 +1,78 @@
 {
-  "verified_at": "2026-12-08T18:59:59-03:00",
-  "date": "2026-12-08",
+  "verified_at": "2026-12-09T22:02:35-03:00",
+  "date": "2026-12-09",
   "total_projects": 3,
   "alerts_count": 0,
   "alerts": [],
   "projects": [
     {
-      "id": "pagina-profissional",
-      "title": "Minha Página Profissional e Acadêmica",
-      "declared_status": "Ativo • Bilíngue (PT/EN)",
-      "primary_url": "https://welles-abreu.github.io/eco-sof-premio-sof/dashboard/index.html",
-      "github_repo": "welles-abreu/welles-abreu.github.io",
+      "id": "eco-sof",
+      "title": "ECO-SOF — Radar Inteligente de Eficiência do Custeio",
+      "declared_status": "Dados Abertos • Multi-Agente",
+      "primary_url": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
+      "github_repo": "welles-abreu/eco-sof-premio-sof",
       "daily_expected": false,
       "http": {
         "ok": true,
         "status_code": 200
       },
       "github": {
-        "repo": "welles-abreu/welles-abreu.github.io",
-        "last_commit_at": "2026-12-05T14:09:28Z",
-        "hours_since_commit": 79.8,
+        "repo": "welles-abreu/eco-sof-premio-sof",
+        "last_commit_at": "2026-12-09T18:41:37Z",
+        "hours_since_commit": 6.3,
         "last_workflow": {
-          "name": "pages build and deployment",
+          "name": "CI",
           "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-12-05T14:09:54Z"
+          "conclusion": "failure",
+          "updated_at": "2026-12-09T18:42:15Z"
         }
       },
       "fresh_ok": true
     },
     {
-      "id": "operacao-carro-pipa",
-      "title": "Dados da Operação Carro-Pipa — Transição Hídrica",
-      "declared_status": "Ativo • 828 Municípios",
-      "primary_url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
-      "github_repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
-      "daily_expected": false,
-      "http": {
-        "ok": true,
-        "status_code": 200
-      },
-      "github": {
-        "repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
-        "last_commit_at": "2026-12-05T14:01:48Z",
-        "hours_since_commit": 80.0,
-        "last_workflow": {
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-12-05T14:02:30Z"
-        }
-      },
-      "fresh_ok": true
-    },
-    {
-      "id": "observatorio-orcamento-cidadao",
-      "title": "Painel de Transparência Orçamentária — Observatório Cidadão",
-      "declared_status": "Atualização Diária • 2020–2026",
-      "primary_url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
-      "github_repo": "welles-abreu/observatorio-orcamento-cidadao",
+      "id": "painel-irrigacao",
+      "title": "Painel de Irrigação — LOA 2026 (MIDR / Subfunção 607)",
+      "declared_status": "Atualização Diária • SIOP",
+      "primary_url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
+      "github_repo": "welles-abreu/painel-irrigacao-midr-2026",
       "daily_expected": true,
       "http": {
         "ok": true,
         "status_code": 200
       },
       "github": {
-        "repo": "welles-abreu/observatorio-orcamento-cidadao",
-        "last_commit_at": "2026-12-08T21:05:57Z",
-        "hours_since_commit": 0.9,
+        "repo": "welles-abreu/painel-irrigacao-midr-2026",
+        "last_commit_at": "2026-12-09T14:26:50Z",
+        "hours_since_commit": 10.6,
         "last_workflow": {
-          "name": "Atualização Diária de Transparência Orçamentária",
+          "name": "pages build and deployment",
           "status": "completed",
-          "conclusion": "failure",
-          "updated_at": "2026-12-08T21:06:03Z"
+          "conclusion": "success",
+          "updated_at": "2026-12-09T14:27:30Z"
+        }
+      },
+      "fresh_ok": true
+    },
+    {
+      "id": "painel-ana-fonte1016",
+      "title": "Observatório da Fonte 1016 — Cobrança pelo Uso da Água (ANA)",
+      "declared_status": "Atualização Diária • SIOP",
+      "primary_url": "https://welles-abreu.github.io/painel-cfurh-fonte1066/",
+      "github_repo": "welles-abreu/painel-ana-fonte1016",
+      "daily_expected": true,
+      "http": {
+        "ok": true,
+        "status_code": 200
+      },
+      "github": {
+        "repo": "welles-abreu/painel-ana-fonte1016",
+        "last_commit_at": "2026-12-09T14:26:46Z",
+        "hours_since_commit": 10.6,
+        "last_workflow": {
+          "name": "Atualização Diária SIOP (Fonte 1016)",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-09T23:56:11Z"
         }
       },
       "fresh_ok": true
