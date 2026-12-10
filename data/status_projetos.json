@@ -1,47 +1,47 @@
 {
-  "ultima_verificacao": "2026-12-09T21:44:39-03:00",
+  "ultima_verificacao": "2026-12-10T01:57:05-03:00",
   "projetos": [
     {
       "id": "pagina-profissional",
       "repo": "welles-abreu/welles-abreu.github.io",
       "url": "https://welles-abreu.github.io/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T18:42:26Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "eco-sof",
       "repo": "welles-abreu/eco-sof-premio-sof",
       "url": "https://welles-abreu.github.io/eco-sof-premio-sof/dashboard/index.html",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T18:41:37Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "operacao-carro-pipa",
       "repo": "welles-abreu/operacao-carro-pipa-transicao-hidrica",
       "url": "https://welles-abreu.github.io/operacao-carro-pipa-transicao-hidrica/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T14:26:43Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "painel-irrigacao",
       "repo": "welles-abreu/painel-irrigacao-midr-2026",
       "url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T14:26:50Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "observatorio-orcamento-cidadao",
       "repo": "welles-abreu/observatorio-orcamento-cidadao",
       "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T23:51:37Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "painel-ana-fonte1016",
       "repo": "welles-abreu/painel-ana-fonte1016",
       "url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-09T14:26:46Z"
+      "ultimo_commit_github": null
     },
     {
       "id": "painel-cfurh-fonte1066",
