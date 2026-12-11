@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-10T01:57:05-03:00",
+  "ultima_atualizacao": "2026-12-11T00:13:35-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-10",
-    "titulo": "The Fundamental Institutions of China's Reforms and Development",
-    "autores": "Chenggang Xu",
-    "periodico": "Journal of Economic Literature",
-    "ano": 2011,
-    "doi": "10.1257/jel.49.4.1076",
-    "url": "https://doi.org/10.1257/jel.49.4.1076",
-    "resumo": "Resumo (original): China's economic reforms have resulted in spectacular growth and poverty reduction. However, China's institutions look ill-suited to achieve such a result, and they indeed suffer from serious shortcomings. To solve the “China puzzle,” this paper analyzes China's institution—a regionally decentralized authoritarian s...",
-    "resumo_en": "China's economic reforms have resulted in spectacular growth and poverty reduction. However, China's institutions look ill-suited to achieve such a result, and they indeed suffer from serious shortcomings. To solve the “China puzzle,” this paper analyzes China's institution—a regionally decentralized authoritarian s...",
+    "data": "2026-12-11",
+    "titulo": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
+    "autores": "Joshua D Angrist, Alan B Krueger",
+    "periodico": "Journal of Economic Perspectives",
+    "ano": 2001,
+    "doi": "10.1257/jep.15.4.69",
+    "url": "https://doi.org/10.1257/jep.15.4.69",
+    "resumo": "Resumo (original): Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
+    "resumo_en": "Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-10",
+      "titulo": "The Fundamental Institutions of China's Reforms and Development",
+      "autores": "Chenggang Xu",
+      "periodico": "Journal of Economic Literature",
+      "ano": 2011,
+      "doi": "10.1257/jel.49.4.1076",
+      "url": "https://doi.org/10.1257/jel.49.4.1076",
+      "resumo": "Resumo (original): China's economic reforms have resulted in spectacular growth and poverty reduction. However, China's institutions look ill-suited to achieve such a result, and they indeed suffer from serious shortcomings. To solve the “China puzzle,” this paper analyzes China's institution—a regionally decentralized authoritarian s...",
+      "resumo_en": "China's economic reforms have resulted in spectacular growth and poverty reduction. However, China's institutions look ill-suited to achieve such a result, and they indeed suffer from serious shortcomings. To solve the “China puzzle,” this paper analyzes China's institution—a regionally decentralized authoritarian s...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-09",
       "titulo": "Designing payments for environmental services in theory and practice: An overview of the issues",
