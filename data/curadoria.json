@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-11T00:13:35-03:00",
+  "ultima_atualizacao": "2026-12-12T00:09:19-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-11",
-    "titulo": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
-    "autores": "Joshua D Angrist, Alan B Krueger",
-    "periodico": "Journal of Economic Perspectives",
-    "ano": 2001,
-    "doi": "10.1257/jep.15.4.69",
-    "url": "https://doi.org/10.1257/jep.15.4.69",
-    "resumo": "Resumo (original): Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
-    "resumo_en": "Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
+    "data": "2026-12-12",
+    "titulo": "Increasing Returns, Path Dependence, and the Study of Politics",
+    "autores": "Paul Pierson",
+    "periodico": "American Political Science Review",
+    "ano": 2000,
+    "doi": "10.2307/2586011",
+    "url": "https://doi.org/10.2307/2586011",
+    "resumo": "Resumo (original): It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
+    "resumo_en": "It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-11",
+      "titulo": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
+      "autores": "Joshua D Angrist, Alan B Krueger",
+      "periodico": "Journal of Economic Perspectives",
+      "ano": 2001,
+      "doi": "10.1257/jep.15.4.69",
+      "url": "https://doi.org/10.1257/jep.15.4.69",
+      "resumo": "Resumo (original): Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
+      "resumo_en": "Instrumental variables was first used in the 1920s to estimate supply and demand elasticities and later to correct for measurement error in single equation models. Recently, instrumental variables have been widely used to reduce bias from omitted variables in estimates of causal relationships. Intuitively, instrumen...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-10",
       "titulo": "The Fundamental Institutions of China's Reforms and Development",

@@ -1,5 +1,5 @@
 {
-  "ultima_verificacao": "2026-12-11T04:00:51-03:00",
+  "ultima_verificacao": "2026-12-12T00:09:19-03:00",
   "projetos": [
     {
       "id": "pagina-profissional",
@@ -34,7 +34,7 @@
       "repo": "welles-abreu/observatorio-orcamento-cidadao",
       "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-11T02:14:16Z"
+      "ultimo_commit_github": "2026-12-12T02:03:50Z"
     },
     {
       "id": "painel-ana-fonte1016",
