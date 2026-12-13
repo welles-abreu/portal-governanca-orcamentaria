@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-12T00:09:19-03:00",
+  "ultima_atualizacao": "2026-12-13T02:32:35-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-12",
-    "titulo": "Increasing Returns, Path Dependence, and the Study of Politics",
-    "autores": "Paul Pierson",
-    "periodico": "American Political Science Review",
+    "data": "2026-12-13",
+    "titulo": "Liberalization, Moral Hazard in Banking, and Prudential Regulation: Are Capital Requirements Enough?",
+    "autores": "Thomas F Hellmann, Kevin C Murdock, Joseph E Stiglitz",
+    "periodico": "American Economic Review",
     "ano": 2000,
-    "doi": "10.2307/2586011",
-    "url": "https://doi.org/10.2307/2586011",
-    "resumo": "Resumo (original): It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
-    "resumo_en": "It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
+    "doi": "10.1257/aer.90.1.147",
+    "url": "https://doi.org/10.1257/aer.90.1.147",
+    "resumo": "Resumo (original): In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
+    "resumo_en": "In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-12",
+      "titulo": "Increasing Returns, Path Dependence, and the Study of Politics",
+      "autores": "Paul Pierson",
+      "periodico": "American Political Science Review",
+      "ano": 2000,
+      "doi": "10.2307/2586011",
+      "url": "https://doi.org/10.2307/2586011",
+      "resumo": "Resumo (original): It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
+      "resumo_en": "It is increasingly common for social scientists to describe political processes as “path dependent.” The concept, however, is often employed without careful elaboration. This article conceptualizes path dependence as a social process grounded in a dynamic of “increasing returns.” Reviewing recent literature in econo...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-11",
       "titulo": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
