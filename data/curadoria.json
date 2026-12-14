@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-13T02:32:35-03:00",
+  "ultima_atualizacao": "2026-12-14T01:53:23-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-13",
-    "titulo": "Liberalization, Moral Hazard in Banking, and Prudential Regulation: Are Capital Requirements Enough?",
-    "autores": "Thomas F Hellmann, Kevin C Murdock, Joseph E Stiglitz",
-    "periodico": "American Economic Review",
-    "ano": 2000,
-    "doi": "10.1257/aer.90.1.147",
-    "url": "https://doi.org/10.1257/aer.90.1.147",
-    "resumo": "Resumo (original): In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
-    "resumo_en": "In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
+    "data": "2026-12-14",
+    "titulo": "Social Norms and Economic Theory",
+    "autores": "Jon Elster",
+    "periodico": "Journal of Economic Perspectives",
+    "ano": 1989,
+    "doi": "10.1257/jep.3.4.99",
+    "url": "https://doi.org/10.1257/jep.3.4.99",
+    "resumo": "Resumo (original): One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
+    "resumo_en": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-13",
+      "titulo": "Liberalization, Moral Hazard in Banking, and Prudential Regulation: Are Capital Requirements Enough?",
+      "autores": "Thomas F Hellmann, Kevin C Murdock, Joseph E Stiglitz",
+      "periodico": "American Economic Review",
+      "ano": 2000,
+      "doi": "10.1257/aer.90.1.147",
+      "url": "https://doi.org/10.1257/aer.90.1.147",
+      "resumo": "Resumo (original): In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
+      "resumo_en": "In a dynamic model of moral hazard, competition can undermine prudent bank behavior. While capital-requirement regulation can induce prudent behavior, the policy yields Pareto-inefficient outcomes. Capital requirements reduce gambling incentives by putting bank equity at risk. However, they also have a perverse effe...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-12",
       "titulo": "Increasing Returns, Path Dependence, and the Study of Politics",
