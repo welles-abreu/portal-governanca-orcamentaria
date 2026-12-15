@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-14T01:53:23-03:00",
+  "ultima_atualizacao": "2026-12-15T04:30:33-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-14",
-    "titulo": "Social Norms and Economic Theory",
-    "autores": "Jon Elster",
-    "periodico": "Journal of Economic Perspectives",
-    "ano": 1989,
-    "doi": "10.1257/jep.3.4.99",
-    "url": "https://doi.org/10.1257/jep.3.4.99",
-    "resumo": "Resumo (original): One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
-    "resumo_en": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
+    "data": "2026-12-15",
+    "titulo": "The Porter Hypothesis at 20: Can Environmental Regulation Enhance Innovation and Competitiveness?",
+    "autores": "Stefan Ambec, Mark A. Cohen, Stewart Elgie, Paul Lanoie",
+    "periodico": "Review of Environmental Economics and Policy",
+    "ano": 2013,
+    "doi": "10.1093/reep/res016",
+    "url": "https://doi.org/10.1093/reep/res016",
+    "resumo": "Resumo (original): Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
+    "resumo_en": "Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-14",
+      "titulo": "Social Norms and Economic Theory",
+      "autores": "Jon Elster",
+      "periodico": "Journal of Economic Perspectives",
+      "ano": 1989,
+      "doi": "10.1257/jep.3.4.99",
+      "url": "https://doi.org/10.1257/jep.3.4.99",
+      "resumo": "Resumo (original): One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
+      "resumo_en": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the la...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-13",
       "titulo": "Liberalization, Moral Hazard in Banking, and Prudential Regulation: Are Capital Requirements Enough?",
