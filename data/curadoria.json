@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-15T04:30:33-03:00",
+  "ultima_atualizacao": "2026-12-16T01:42:30-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-15",
-    "titulo": "The Porter Hypothesis at 20: Can Environmental Regulation Enhance Innovation and Competitiveness?",
-    "autores": "Stefan Ambec, Mark A. Cohen, Stewart Elgie, Paul Lanoie",
-    "periodico": "Review of Environmental Economics and Policy",
-    "ano": 2013,
-    "doi": "10.1093/reep/res016",
-    "url": "https://doi.org/10.1093/reep/res016",
-    "resumo": "Resumo (original): Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
-    "resumo_en": "Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
+    "data": "2026-12-16",
+    "titulo": "Reframing public participation: strategies for the 21st century",
+    "autores": "Judith E. Innes, David E. Booher",
+    "periodico": "Planning Theory &amp; Practice",
+    "ano": 2004,
+    "doi": "10.1080/1464935042000293170",
+    "url": "https://doi.org/10.1080/1464935042000293170",
+    "resumo": "Resumo (original): This article makes the case that legally required participation methods in the US not only do not meet most basic goals for public participation, but they are also counterproductive, causing anger and mistrust. Both theory and practice are dominated by ambivalence about the idea of participation itself. Both struggl...",
+    "resumo_en": "This article makes the case that legally required participation methods in the US not only do not meet most basic goals for public participation, but they are also counterproductive, causing anger and mistrust. Both theory and practice are dominated by ambivalence about the idea of participation itself. Both struggl...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-15",
+      "titulo": "The Porter Hypothesis at 20: Can Environmental Regulation Enhance Innovation and Competitiveness?",
+      "autores": "Stefan Ambec, Mark A. Cohen, Stewart Elgie, Paul Lanoie",
+      "periodico": "Review of Environmental Economics and Policy",
+      "ano": 2013,
+      "doi": "10.1093/reep/res016",
+      "url": "https://doi.org/10.1093/reep/res016",
+      "resumo": "Resumo (original): Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
+      "resumo_en": "Some twenty years ago, Harvard Business School economist and strategy professor Michael Porter challenged conventional wisdom about the impact of environmental regulation on business by declaring that well-designed regulation could actually enhance competitiveness. The traditional view of environmental regulation he...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-14",
       "titulo": "Social Norms and Economic Theory",
