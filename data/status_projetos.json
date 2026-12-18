@@ -1,5 +1,5 @@
 {
-  "ultima_verificacao": "2026-12-17T15:52:17-03:00",
+  "ultima_verificacao": "2026-12-18T13:08:49-03:00",
   "projetos": [
     {
       "id": "pagina-profissional",
@@ -34,14 +34,14 @@
       "repo": "welles-abreu/observatorio-orcamento-cidadao",
       "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-17T15:33:11Z"
+      "ultimo_commit_github": "2026-12-18T15:33:47Z"
     },
     {
       "id": "painel-ana-fonte1016",
       "repo": "welles-abreu/painel-ana-fonte1016",
       "url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-17T15:39:49Z"
+      "ultimo_commit_github": "2026-12-18T15:38:39Z"
     },
     {
       "id": "painel-cfurh-fonte1066",

@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-17T13:25:05-03:00",
+  "ultima_atualizacao": "2026-12-18T13:08:49-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-17",
-    "titulo": "Why Do Management Practices Differ across Firms and Countries?",
-    "autores": "Nicholas Bloom, John Van Reenen",
-    "periodico": "Journal of Economic Perspectives",
-    "ano": 2010,
-    "doi": "10.1257/jep.24.1.203",
-    "url": "https://doi.org/10.1257/jep.24.1.203",
-    "resumo": "Resumo (original): Economists have long puzzled over the astounding differences in productivity between firms and countries. In this paper, we present evidence on a possible explanation for persistent differences in productivity at the firm and the national level—namely, that such differences largely reflect variations in management p...",
-    "resumo_en": "Economists have long puzzled over the astounding differences in productivity between firms and countries. In this paper, we present evidence on a possible explanation for persistent differences in productivity at the firm and the national level—namely, that such differences largely reflect variations in management p...",
+    "data": "2026-12-18",
+    "titulo": "The East Asian Financial Crisis: Diagnosis, Remedies, Prospects",
+    "autores": "Steven Radelet, Jeffrey D. Sachs, Richard N. Cooper, Barry P. Bosworth",
+    "periodico": "Brookings Papers on Economic Activity",
+    "ano": 1998,
+    "doi": "10.2307/2534670",
+    "url": "https://doi.org/10.2307/2534670",
+    "resumo": "Resumo (original): We are grateful for excellent research assistance from Mumtaz Hussain, Dilip Parajuli, Amar Hamoudi, and Gopal Garuda, and for valuable inputs from Frank Flatters. We also thank very much our discussants, Richard Cooper and Barry Bosworth, for their comments and suggestions. Partially sponsored by the Office of Emer...",
+    "resumo_en": "We are grateful for excellent research assistance from Mumtaz Hussain, Dilip Parajuli, Amar Hamoudi, and Gopal Garuda, and for valuable inputs from Frank Flatters. We also thank very much our discussants, Richard Cooper and Barry Bosworth, for their comments and suggestions. Partially sponsored by the Office of Emer...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-17",
+      "titulo": "Why Do Management Practices Differ across Firms and Countries?",
+      "autores": "Nicholas Bloom, John Van Reenen",
+      "periodico": "Journal of Economic Perspectives",
+      "ano": 2010,
+      "doi": "10.1257/jep.24.1.203",
+      "url": "https://doi.org/10.1257/jep.24.1.203",
+      "resumo": "Resumo (original): Economists have long puzzled over the astounding differences in productivity between firms and countries. In this paper, we present evidence on a possible explanation for persistent differences in productivity at the firm and the national level—namely, that such differences largely reflect variations in management p...",
+      "resumo_en": "Economists have long puzzled over the astounding differences in productivity between firms and countries. In this paper, we present evidence on a possible explanation for persistent differences in productivity at the firm and the national level—namely, that such differences largely reflect variations in management p...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-16",
       "titulo": "Reframing public participation: strategies for the 21st century",
