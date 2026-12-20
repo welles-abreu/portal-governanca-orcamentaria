@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-19T12:25:48-03:00",
+  "ultima_atualizacao": "2026-12-20T12:37:19-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-19",
-    "titulo": "Federalism as a Commitment to Preserving Market Incentives",
-    "autores": "Yingyi Qian, Barry R Weingast",
-    "periodico": "Journal of Economic Perspectives",
-    "ano": 1997,
-    "doi": "10.1257/jep.11.4.83",
-    "url": "https://doi.org/10.1257/jep.11.4.83",
-    "resumo": "Resumo (original): The authors advance a new perspective in the study of federalism. Their approach views federalism as a governance solution of the state to credibly preserving market incentives. Market incentives are preserved if the state is credibly prevented from compromising on future economic success and from bailing out future...",
-    "resumo_en": "The authors advance a new perspective in the study of federalism. Their approach views federalism as a governance solution of the state to credibly preserving market incentives. Market incentives are preserved if the state is credibly prevented from compromising on future economic success and from bailing out future...",
+    "data": "2026-12-20",
+    "titulo": "Improving the Quality of Health Care in the United Kingdom and the United States: A Framework for Change",
+    "autores": "Ewan B. Ferlie, Stephen M. Shortell",
+    "periodico": "The Milbank Quarterly",
+    "ano": 2001,
+    "doi": "10.1111/1468-0009.00206",
+    "url": "https://doi.org/10.1111/1468-0009.00206",
+    "resumo": "Resumo (original): Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
+    "resumo_en": "Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-19",
+      "titulo": "Federalism as a Commitment to Preserving Market Incentives",
+      "autores": "Yingyi Qian, Barry R Weingast",
+      "periodico": "Journal of Economic Perspectives",
+      "ano": 1997,
+      "doi": "10.1257/jep.11.4.83",
+      "url": "https://doi.org/10.1257/jep.11.4.83",
+      "resumo": "Resumo (original): The authors advance a new perspective in the study of federalism. Their approach views federalism as a governance solution of the state to credibly preserving market incentives. Market incentives are preserved if the state is credibly prevented from compromising on future economic success and from bailing out future...",
+      "resumo_en": "The authors advance a new perspective in the study of federalism. Their approach views federalism as a governance solution of the state to credibly preserving market incentives. Market incentives are preserved if the state is credibly prevented from compromising on future economic success and from bailing out future...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-18",
       "titulo": "The East Asian Financial Crisis: Diagnosis, Remedies, Prospects",
