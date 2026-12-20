@@ -1,9 +1,11 @@
 {
-  "verified_at": "2026-12-19T12:32:42-03:00",
-  "date": "2026-12-19",
+  "verified_at": "2026-12-20T12:45:23-03:00",
+  "date": "2026-12-20",
   "total_projects": 3,
-  "alerts_count": 0,
-  "alerts": [],
+  "alerts_count": 1,
+  "alerts": [
+    "painel-ana-fonte1016: sem atualização há 48.1h (>48h)"
+  ],
   "projects": [
     {
       "id": "eco-sof",
@@ -19,7 +21,7 @@
       "github": {
         "repo": "welles-abreu/eco-sof-premio-sof",
         "last_commit_at": "2026-12-09T18:41:37Z",
-        "hours_since_commit": 236.9,
+        "hours_since_commit": 261.1,
         "last_workflow": {
           "name": "CI",
           "status": "completed",
@@ -42,13 +44,13 @@
       },
       "github": {
         "repo": "welles-abreu/painel-irrigacao-midr-2026",
-        "last_commit_at": "2026-12-18T17:40:05Z",
-        "hours_since_commit": 21.9,
+        "last_commit_at": "2026-12-19T16:56:49Z",
+        "hours_since_commit": 22.8,
         "last_workflow": {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-18T17:41:03Z"
+          "updated_at": "2026-12-19T16:57:51Z"
         }
       },
       "fresh_ok": true
@@ -67,15 +69,15 @@
       "github": {
         "repo": "welles-abreu/painel-ana-fonte1016",
         "last_commit_at": "2026-12-18T15:38:39Z",
-        "hours_since_commit": 23.9,
+        "hours_since_commit": 48.1,
         "last_workflow": {
           "name": "Atualização Diária SIOP (Fonte 1016)",
           "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-12-19T14:54:07Z"
+          "conclusion": "failure",
+          "updated_at": "2026-12-20T15:07:00Z"
         }
       },
-      "fresh_ok": true
+      "fresh_ok": false
     }
   ]
 }
