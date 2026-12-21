@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-20T12:37:19-03:00",
+  "ultima_atualizacao": "2026-12-21T16:45:24-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-20",
-    "titulo": "Improving the Quality of Health Care in the United Kingdom and the United States: A Framework for Change",
-    "autores": "Ewan B. Ferlie, Stephen M. Shortell",
-    "periodico": "The Milbank Quarterly",
-    "ano": 2001,
-    "doi": "10.1111/1468-0009.00206",
-    "url": "https://doi.org/10.1111/1468-0009.00206",
-    "resumo": "Resumo (original): Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
-    "resumo_en": "Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
+    "data": "2026-12-21",
+    "titulo": "The Ricardian Approach to Budget Deficits",
+    "autores": "Robert J Barro",
+    "periodico": "Journal of Economic Perspectives",
+    "ano": 1989,
+    "doi": "10.1257/jep.3.2.37",
+    "url": "https://doi.org/10.1257/jep.3.2.37",
+    "resumo": "Resumo (original): In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
+    "resumo_en": "In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-20",
+      "titulo": "Improving the Quality of Health Care in the United Kingdom and the United States: A Framework for Change",
+      "autores": "Ewan B. Ferlie, Stephen M. Shortell",
+      "periodico": "The Milbank Quarterly",
+      "ano": 2001,
+      "doi": "10.1111/1468-0009.00206",
+      "url": "https://doi.org/10.1111/1468-0009.00206",
+      "resumo": "Resumo (original): Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
+      "resumo_en": "Fueled by public incidents and growing evidence of deficiencies in care, concern over the quality and outcomes of care has increased in both the United Kingdom and the United States. Both countries have launched a number of initiatives to deal with these issues. These initiatives are unlikely to achieve their object...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-19",
       "titulo": "Federalism as a Commitment to Preserving Market Incentives",
