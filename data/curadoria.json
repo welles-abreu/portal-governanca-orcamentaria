@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-21T16:45:24-03:00",
+  "ultima_atualizacao": "2026-12-22T14:28:28-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-21",
-    "titulo": "The Ricardian Approach to Budget Deficits",
-    "autores": "Robert J Barro",
-    "periodico": "Journal of Economic Perspectives",
-    "ano": 1989,
-    "doi": "10.1257/jep.3.2.37",
-    "url": "https://doi.org/10.1257/jep.3.2.37",
-    "resumo": "Resumo (original): In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
-    "resumo_en": "In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
+    "data": "2026-12-22",
+    "titulo": "Global health 2035: a world converging within a generation",
+    "autores": "Dean T Jamison, Lawrence H Summers, George Alleyne, Kenneth J Arrow, Seth Berkley, Agnes Binagwaho, Flavia Bustreo, David Evans, Richard G A Feachem, Julio Frenk, Gargee Ghosh, Sue J Goldie, Yan Guo, Sanjeev Gupta, Richard Horton, Margaret E Kruk, Adel Mahmoud, Linah K Mohohlo, Mthuli Ncube, Ariel Pablos-Mendez, K Srinath Reddy, Helen Saxenian, Agnes Soucat, Karen H Ulltveit-Moe, Gavin Yamey",
+    "periodico": "The Lancet",
+    "ano": 2013,
+    "doi": "10.1016/s0140-6736(13)62105-4",
+    "url": "https://doi.org/10.1016/s0140-6736(13)62105-4",
+    "resumo": "Estudo científico publicado em The Lancet (2013) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
+    "resumo_en": "Peer-reviewed study published in The Lancet (2013) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-21",
+      "titulo": "The Ricardian Approach to Budget Deficits",
+      "autores": "Robert J Barro",
+      "periodico": "Journal of Economic Perspectives",
+      "ano": 1989,
+      "doi": "10.1257/jep.3.2.37",
+      "url": "https://doi.org/10.1257/jep.3.2.37",
+      "resumo": "Resumo (original): In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
+      "resumo_en": "In recent years there has been a lot of discussion about U.S. budget deficits. Many economists and other observers have viewed these deficits as harmful to the U.S. and world economies. The supposed harmful effects include high real interest rates, low saving, low rates of economic growth, large current-account defi...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-20",
       "titulo": "Improving the Quality of Health Care in the United Kingdom and the United States: A Framework for Change",
