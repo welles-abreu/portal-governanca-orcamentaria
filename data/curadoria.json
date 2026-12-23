@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-22T14:28:28-03:00",
+  "ultima_atualizacao": "2026-12-23T14:09:02-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-22",
-    "titulo": "Global health 2035: a world converging within a generation",
-    "autores": "Dean T Jamison, Lawrence H Summers, George Alleyne, Kenneth J Arrow, Seth Berkley, Agnes Binagwaho, Flavia Bustreo, David Evans, Richard G A Feachem, Julio Frenk, Gargee Ghosh, Sue J Goldie, Yan Guo, Sanjeev Gupta, Richard Horton, Margaret E Kruk, Adel Mahmoud, Linah K Mohohlo, Mthuli Ncube, Ariel Pablos-Mendez, K Srinath Reddy, Helen Saxenian, Agnes Soucat, Karen H Ulltveit-Moe, Gavin Yamey",
-    "periodico": "The Lancet",
-    "ano": 2013,
-    "doi": "10.1016/s0140-6736(13)62105-4",
-    "url": "https://doi.org/10.1016/s0140-6736(13)62105-4",
-    "resumo": "Estudo científico publicado em The Lancet (2013) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
-    "resumo_en": "Peer-reviewed study published in The Lancet (2013) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+    "data": "2026-12-23",
+    "titulo": "The Capital Asset Pricing Model: Theory and Evidence",
+    "autores": "Eugene F Fama, Kenneth R French",
+    "periodico": "Journal of Economic Perspectives",
+    "ano": 2004,
+    "doi": "10.1257/0895330042162430",
+    "url": "https://doi.org/10.1257/0895330042162430",
+    "resumo": "Resumo (original): The capital asset pricing model (CAPM) of William Sharpe (1964) and John Lintner (1965) marks the birth of asset pricing theory (resulting in a Nobel Prize for Sharpe in 1990). Before their breakthrough, there were no asset pricing models built from first principles about the nature of tastes and investment opportun...",
+    "resumo_en": "The capital asset pricing model (CAPM) of William Sharpe (1964) and John Lintner (1965) marks the birth of asset pricing theory (resulting in a Nobel Prize for Sharpe in 1990). Before their breakthrough, there were no asset pricing models built from first principles about the nature of tastes and investment opportun...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-22",
+      "titulo": "Global health 2035: a world converging within a generation",
+      "autores": "Dean T Jamison, Lawrence H Summers, George Alleyne, Kenneth J Arrow, Seth Berkley, Agnes Binagwaho, Flavia Bustreo, David Evans, Richard G A Feachem, Julio Frenk, Gargee Ghosh, Sue J Goldie, Yan Guo, Sanjeev Gupta, Richard Horton, Margaret E Kruk, Adel Mahmoud, Linah K Mohohlo, Mthuli Ncube, Ariel Pablos-Mendez, K Srinath Reddy, Helen Saxenian, Agnes Soucat, Karen H Ulltveit-Moe, Gavin Yamey",
+      "periodico": "The Lancet",
+      "ano": 2013,
+      "doi": "10.1016/s0140-6736(13)62105-4",
+      "url": "https://doi.org/10.1016/s0140-6736(13)62105-4",
+      "resumo": "Estudo científico publicado em The Lancet (2013) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
+      "resumo_en": "Peer-reviewed study published in The Lancet (2013) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-21",
       "titulo": "The Ricardian Approach to Budget Deficits",
