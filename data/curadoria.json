@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-25T15:52:52-03:00",
+  "ultima_atualizacao": "2026-12-26T14:46:09-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-25",
-    "titulo": "Behavioural factors affecting the adoption of sustainable farming practices: a policy-oriented review",
-    "autores": "François J Dessart, Jesús Barreiro-Hurlé, René van Bavel",
-    "periodico": "European Review of Agricultural Economics",
-    "ano": 2019,
-    "doi": "10.1093/erae/jbz019",
-    "url": "https://doi.org/10.1093/erae/jbz019",
-    "resumo": "Resumo (original): This paper reviews the findings from the last 20 years on the behavioural factors that influence farmers’ decisions to adopt environmentally sustainable practices. It also proposes policy options to increase adoption, based on these behavioural factors and embedded in the EU Common Agricultural Policy. Behavioural f...",
-    "resumo_en": "This paper reviews the findings from the last 20 years on the behavioural factors that influence farmers’ decisions to adopt environmentally sustainable practices. It also proposes policy options to increase adoption, based on these behavioural factors and embedded in the EU Common Agricultural Policy. Behavioural f...",
+    "data": "2026-12-26",
+    "titulo": "Systemic Banking Crises",
+    "autores": "Fabian Valencia, Luc Laeven",
+    "periodico": "IMF Working Papers",
+    "ano": 2008,
+    "doi": "10.5089/9781451870824.001",
+    "url": "https://doi.org/10.5089/9781451870824.001",
+    "resumo": "Resumo (original): This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
+    "resumo_en": "This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-25",
+      "titulo": "Behavioural factors affecting the adoption of sustainable farming practices: a policy-oriented review",
+      "autores": "François J Dessart, Jesús Barreiro-Hurlé, René van Bavel",
+      "periodico": "European Review of Agricultural Economics",
+      "ano": 2019,
+      "doi": "10.1093/erae/jbz019",
+      "url": "https://doi.org/10.1093/erae/jbz019",
+      "resumo": "Resumo (original): This paper reviews the findings from the last 20 years on the behavioural factors that influence farmers’ decisions to adopt environmentally sustainable practices. It also proposes policy options to increase adoption, based on these behavioural factors and embedded in the EU Common Agricultural Policy. Behavioural f...",
+      "resumo_en": "This paper reviews the findings from the last 20 years on the behavioural factors that influence farmers’ decisions to adopt environmentally sustainable practices. It also proposes policy options to increase adoption, based on these behavioural factors and embedded in the EU Common Agricultural Policy. Behavioural f...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-24",
       "titulo": "The contingency theory of management accounting and control: 1980–2014",
