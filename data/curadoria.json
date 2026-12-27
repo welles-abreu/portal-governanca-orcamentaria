@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-26T14:46:09-03:00",
+  "ultima_atualizacao": "2026-12-27T15:09:01-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-26",
-    "titulo": "Systemic Banking Crises",
-    "autores": "Fabian Valencia, Luc Laeven",
-    "periodico": "IMF Working Papers",
-    "ano": 2008,
-    "doi": "10.5089/9781451870824.001",
-    "url": "https://doi.org/10.5089/9781451870824.001",
-    "resumo": "Resumo (original): This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
-    "resumo_en": "This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
+    "data": "2026-12-27",
+    "titulo": "Medical Care Costs: How Much Welfare Loss?",
+    "autores": "Joseph P Newhouse",
+    "periodico": "Journal of Economic Perspectives",
+    "ano": 1992,
+    "doi": "10.1257/jep.6.3.3",
+    "url": "https://doi.org/10.1257/jep.6.3.3",
+    "resumo": "Resumo (original): Hardly a week goes by without a front-page newspaper article on rising health care costs and the uninsured. In this article, I focus mainly on costs, arguing that the issue has been somewhat misconceived: while the level of medical care spending in the U.S. is a cause for concern, the welfare losses associated with...",
+    "resumo_en": "Hardly a week goes by without a front-page newspaper article on rising health care costs and the uninsured. In this article, I focus mainly on costs, arguing that the issue has been somewhat misconceived: while the level of medical care spending in the U.S. is a cause for concern, the welfare losses associated with...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-26",
+      "titulo": "Systemic Banking Crises",
+      "autores": "Fabian Valencia, Luc Laeven",
+      "periodico": "IMF Working Papers",
+      "ano": 2008,
+      "doi": "10.5089/9781451870824.001",
+      "url": "https://doi.org/10.5089/9781451870824.001",
+      "resumo": "Resumo (original): This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
+      "resumo_en": "This paper presents a new database on the timing of systemic banking crises and policy responses to resolve them. The database covers the universe of systemic banking crises for the period 1970-2007, with detailed data on crisis containment and resolution policies for 42 crisis episodes, and also includes data on th...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-25",
       "titulo": "Behavioural factors affecting the adoption of sustainable farming practices: a policy-oriented review",
