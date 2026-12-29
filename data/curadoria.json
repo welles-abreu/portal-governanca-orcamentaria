@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-28T19:48:23-03:00",
+  "ultima_atualizacao": "2026-12-29T17:13:36-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-28",
-    "titulo": "Impact of tourism development upon environmental sustainability: a suggested framework for sustainable ecotourism",
-    "autores": "Qadar Bakhsh Baloch, Syed Naseeb Shah, Nadeem Iqbal, Muhammad Sheeraz, Muhammad Asadullah, Sourath Mahar, Asia Umar Khan",
-    "periodico": "Environmental Science and Pollution Research",
-    "ano": 2022,
-    "doi": "10.1007/s11356-022-22496-w",
-    "url": "https://doi.org/10.1007/s11356-022-22496-w",
-    "resumo": "Estudo científico publicado em Environmental Science and Pollution Research (2022) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
-    "resumo_en": "Peer-reviewed study published in Environmental Science and Pollution Research (2022) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+    "data": "2026-12-29",
+    "titulo": "Electoral Accountability and Corruption: Evidence from the Audits of Local Governments",
+    "autores": "Claudio Ferraz, Frederico Finan",
+    "periodico": "American Economic Review",
+    "ano": 2011,
+    "doi": "10.1257/aer.101.4.1274",
+    "url": "https://doi.org/10.1257/aer.101.4.1274",
+    "resumo": "Resumo (original): We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
+    "resumo_en": "We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-28",
+      "titulo": "Impact of tourism development upon environmental sustainability: a suggested framework for sustainable ecotourism",
+      "autores": "Qadar Bakhsh Baloch, Syed Naseeb Shah, Nadeem Iqbal, Muhammad Sheeraz, Muhammad Asadullah, Sourath Mahar, Asia Umar Khan",
+      "periodico": "Environmental Science and Pollution Research",
+      "ano": 2022,
+      "doi": "10.1007/s11356-022-22496-w",
+      "url": "https://doi.org/10.1007/s11356-022-22496-w",
+      "resumo": "Estudo científico publicado em Environmental Science and Pollution Research (2022) sobre governança orçamentária, accountability e gestão fiscal no setor público. Consulte o texto integral pelo link oficial do DOI.",
+      "resumo_en": "Peer-reviewed study published in Environmental Science and Pollution Research (2022) examining budgetary governance, accountability, and fiscal management in the public sector. Access the full text via the official DOI link.",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-27",
       "titulo": "Medical Care Costs: How Much Welfare Loss?",
