@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-29T17:13:36-03:00",
+  "ultima_atualizacao": "2026-12-30T20:24:03-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-29",
-    "titulo": "Electoral Accountability and Corruption: Evidence from the Audits of Local Governments",
-    "autores": "Claudio Ferraz, Frederico Finan",
-    "periodico": "American Economic Review",
-    "ano": 2011,
-    "doi": "10.1257/aer.101.4.1274",
-    "url": "https://doi.org/10.1257/aer.101.4.1274",
-    "resumo": "Resumo (original): We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
-    "resumo_en": "We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
+    "data": "2026-12-30",
+    "titulo": "Research on Policy Implementation: Assessment and Prospects",
+    "autores": "L. J. O'Toole",
+    "periodico": "Journal of Public Administration Research and Theory",
+    "ano": 2000,
+    "doi": "10.1093/oxfordjournals.jpart.a024270",
+    "url": "https://doi.org/10.1093/oxfordjournals.jpart.a024270",
+    "resumo": "Resumo (original): While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
+    "resumo_en": "While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-29",
+      "titulo": "Electoral Accountability and Corruption: Evidence from the Audits of Local Governments",
+      "autores": "Claudio Ferraz, Frederico Finan",
+      "periodico": "American Economic Review",
+      "ano": 2011,
+      "doi": "10.1257/aer.101.4.1274",
+      "url": "https://doi.org/10.1257/aer.101.4.1274",
+      "resumo": "Resumo (original): We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
+      "resumo_en": "We show that political institutions affect corruption levels. We use audit reports in Brazil to construct new measures of political corruption in local governments and test whether electoral accountability affects the corruption practices of incumbent politicians. We find significantly less corruption in municipalit...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-28",
       "titulo": "Impact of tourism development upon environmental sustainability: a suggested framework for sustainable ecotourism",
