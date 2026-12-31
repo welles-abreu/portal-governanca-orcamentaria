@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-30T20:24:03-03:00",
+  "ultima_atualizacao": "2026-12-31T17:01:20-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-30",
-    "titulo": "Research on Policy Implementation: Assessment and Prospects",
-    "autores": "L. J. O'Toole",
-    "periodico": "Journal of Public Administration Research and Theory",
-    "ano": 2000,
-    "doi": "10.1093/oxfordjournals.jpart.a024270",
-    "url": "https://doi.org/10.1093/oxfordjournals.jpart.a024270",
-    "resumo": "Resumo (original): While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
-    "resumo_en": "While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
+    "data": "2026-12-31",
+    "titulo": "The European Union general data protection regulation: what it is and what it means",
+    "autores": "Chris Jay Hoofnagle, Bart van der Sloot, Frederik Zuiderveen Borgesius",
+    "periodico": "Information &amp; Communications Technology Law",
+    "ano": 2019,
+    "doi": "10.1080/13600834.2019.1573501",
+    "url": "https://doi.org/10.1080/13600834.2019.1573501",
+    "resumo": "Resumo (original): This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
+    "resumo_en": "This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-30",
+      "titulo": "Research on Policy Implementation: Assessment and Prospects",
+      "autores": "L. J. O'Toole",
+      "periodico": "Journal of Public Administration Research and Theory",
+      "ano": 2000,
+      "doi": "10.1093/oxfordjournals.jpart.a024270",
+      "url": "https://doi.org/10.1093/oxfordjournals.jpart.a024270",
+      "resumo": "Resumo (original): While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
+      "resumo_en": "While policy implementation no longer frames the core question of public management and public policy, some scholars have debated appropriate steps for revitalization. And the practical world stands just as much in need now of valid knowledge about policy implementation as ever. Where has all the policy implementati...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-29",
       "titulo": "Electoral Accountability and Corruption: Evidence from the Audits of Local Governments",
