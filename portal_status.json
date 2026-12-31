@@ -1,6 +1,6 @@
 {
-  "verified_at": "2026-12-29T17:32:15-03:00",
-  "date": "2026-12-29",
+  "verified_at": "2026-12-31T17:17:48-03:00",
+  "date": "2026-12-31",
   "total_projects": 3,
   "alerts_count": 0,
   "alerts": [],
@@ -19,7 +19,7 @@
       "github": {
         "repo": "welles-abreu/eco-sof-premio-sof",
         "last_commit_at": "2026-12-23T19:02:22Z",
-        "hours_since_commit": 145.5,
+        "hours_since_commit": 193.3,
         "last_workflow": {
           "name": "CI",
           "status": "completed",
@@ -42,13 +42,13 @@
       },
       "github": {
         "repo": "welles-abreu/painel-irrigacao-midr-2026",
-        "last_commit_at": "2026-12-29T19:53:35Z",
-        "hours_since_commit": 0.6,
+        "last_commit_at": "2026-12-31T19:46:51Z",
+        "hours_since_commit": 0.5,
         "last_workflow": {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-29T19:54:29Z"
+          "updated_at": "2026-12-31T19:47:35Z"
         }
       },
       "fresh_ok": true
@@ -66,13 +66,13 @@
       },
       "github": {
         "repo": "welles-abreu/painel-ana-fonte1016",
-        "last_commit_at": "2026-12-29T19:53:16Z",
-        "hours_since_commit": 0.7,
+        "last_commit_at": "2026-12-31T19:46:50Z",
+        "hours_since_commit": 0.5,
         "last_workflow": {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-29T19:53:49Z"
+          "updated_at": "2026-12-31T19:47:17Z"
         }
       },
       "fresh_ok": true
