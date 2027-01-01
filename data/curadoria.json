@@ -1,19 +1,31 @@
 {
-  "ultima_atualizacao": "2026-12-31T17:01:20-03:00",
+  "ultima_atualizacao": "2027-01-01T17:10:22-03:00",
   "fonte_verificacao": "Crossref REST API & OpenAlex",
   "hoje": {
-    "data": "2026-12-31",
-    "titulo": "The European Union general data protection regulation: what it is and what it means",
-    "autores": "Chris Jay Hoofnagle, Bart van der Sloot, Frederik Zuiderveen Borgesius",
-    "periodico": "Information &amp; Communications Technology Law",
-    "ano": 2019,
-    "doi": "10.1080/13600834.2019.1573501",
-    "url": "https://doi.org/10.1080/13600834.2019.1573501",
-    "resumo": "Resumo (original): This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
-    "resumo_en": "This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
+    "data": "2027-01-01",
+    "titulo": "The Role of the State in Financial Markets",
+    "autores": "Joseph E. Stiglitz",
+    "periodico": "The World Bank Economic Review",
+    "ano": 1993,
+    "doi": "10.1093/wber/7.suppl_1.19",
+    "url": "https://doi.org/10.1093/wber/7.suppl_1.19",
+    "resumo": "Resumo (original): This paper reexamines the role of the state in financial markets and identifies seven major market failures that provide a potential rationale for government intervention. In practice, government interventions in capital markets, even in industrial countries, have been pervasive. The paper provides a taxonomy of tho...",
+    "resumo_en": "This paper reexamines the role of the state in financial markets and identifies seven major market failures that provide a potential rationale for government intervention. In practice, government interventions in capital markets, even in industrial countries, have been pervasive. The paper provides a taxonomy of tho...",
     "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
   },
   "historico": [
+    {
+      "data": "2026-12-31",
+      "titulo": "The European Union general data protection regulation: what it is and what it means",
+      "autores": "Chris Jay Hoofnagle, Bart van der Sloot, Frederik Zuiderveen Borgesius",
+      "periodico": "Information &amp; Communications Technology Law",
+      "ano": 2019,
+      "doi": "10.1080/13600834.2019.1573501",
+      "url": "https://doi.org/10.1080/13600834.2019.1573501",
+      "resumo": "Resumo (original): This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
+      "resumo_en": "This paper introduces the strategic approach to regulating personal data and the normative foundations of the European Union’s General Data Protection Regulation (‘GDPR’). We explain the genesis of the GDPR, which is best understood as an extension and refinement of existing requirements imposed by the 1995 Data Pro...",
+      "verificado_em": "Crossref API & OpenAlex (HTTP 200)"
+    },
     {
       "data": "2026-12-30",
       "titulo": "Research on Policy Implementation: Assessment and Prospects",

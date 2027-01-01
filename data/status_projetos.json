@@ -1,5 +1,5 @@
 {
-  "ultima_verificacao": "2026-12-31T17:01:20-03:00",
+  "ultima_verificacao": "2027-01-01T17:10:22-03:00",
   "projetos": [
     {
       "id": "pagina-profissional",
@@ -27,21 +27,21 @@
       "repo": "welles-abreu/painel-irrigacao-midr-2026",
       "url": "https://welles-abreu.github.io/painel-irrigacao-midr-2026/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-31T19:46:51Z"
+      "ultimo_commit_github": "2027-01-01T19:45:43Z"
     },
     {
       "id": "observatorio-orcamento-cidadao",
       "repo": "welles-abreu/observatorio-orcamento-cidadao",
       "url": "https://welles-abreu.github.io/observatorio-orcamento-cidadao/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-31T19:56:56Z"
+      "ultimo_commit_github": "2027-01-01T19:58:36Z"
     },
     {
       "id": "painel-ana-fonte1016",
       "repo": "welles-abreu/painel-ana-fonte1016",
       "url": "https://welles-abreu.github.io/painel-ana-fonte1016/",
       "http_status": 200,
-      "ultimo_commit_github": "2026-12-31T19:46:50Z"
+      "ultimo_commit_github": "2027-01-01T19:45:21Z"
     },
     {
       "id": "painel-cfurh-fonte1066",
